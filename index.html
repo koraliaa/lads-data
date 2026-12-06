@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>恋与深空</title>
+	<style>
+		:root {
+			--bg: #f6f4f2;
+			--panel: #ffffff;
+			--border: #e6e1dd;
+			--text: #23262b;
+			--muted: #7a808a;
+			--accent: #a86472;
+		}
+
+		* { box-sizing: border-box; }
+
+		body {
+			margin: 0;
+			min-height: 100vh;
+			background: var(--bg);
+			color: var(--text);
+			font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+		}
+
+		.PageHeader {
+			max-width: 1100px;
+			margin: 0 auto;
+			padding: 44px 20px 12px;
+		}
+
+		.PageTitle {
+			margin: 0;
+			font-size: 28px;
+			font-weight: 600;
+		}
+
+		.PageMeta {
+			margin: 10px 0 0;
+			font-size: 13px;
+			color: var(--muted);
+		}
+
+		.Gallery {
+			max-width: 1100px;
+			margin: 0 auto;
+			padding: 20px 20px 64px;
+		}
+
+		.GalleryItem {
+			margin: 0;
+			background: var(--panel);
+			border: 1px solid var(--border);
+			border-radius: 12px;
+			overflow: hidden;
+			box-shadow: 0 6px 24px rgb(60 48 42 / 6%);
+		}
+
+		.GalleryImage {
+			display: block;
+			width: 100%;
+			height: auto;
+		}
+
+		.GalleryCaption {
+			padding: 10px 12px;
+			font-size: 13px;
+			color: var(--muted);
+			text-align: center;
+		}
+
+		.GalleryState {
+			margin: 0;
+			padding: 72px 0;
+			text-align: center;
+			color: var(--muted);
+			font-size: 14px;
+		}
+
+		.PageFooter {
+			max-width: 1100px;
+			margin: 0 auto;
+			padding: 0 20px 40px;
+			font-size: 12px;
+			color: var(--muted);
+			text-align: center;
+		}
+
+		@media (max-width: 640px) {
+			.PageHeader { padding-top: 30px; }
+			.PageTitle { font-size: 22px; }
+		}
+	</style>
+</head>
+<body>
+	<header class="PageHeader">
+		<h1 class="PageTitle">恋与深空</h1>
+		<p class="PageMeta" id="PageMeta">加载中…</p>
+	</header>
+
+	<main class="Gallery" id="Gallery">
+		<p class="GalleryState">加载中…</p>
+	</main>
+
+	<footer class="PageFooter">排名数据每日自动更新。</footer>
+
+	<script>
+		const MANIFEST_URL = 'images/latest.json';
+
+		const render = (manifest) => {
+			const meta = document.getElementById('PageMeta');
+			const gallery = document.getElementById('Gallery');
+			const images = Array.isArray(manifest?.groups)
+				? manifest.groups.flatMap((group) => (Array.isArray(group?.images) ? group.images : [])).filter((image) => image?.src)
+				: [];
+
+			meta.textContent = images.length
+				? `数据日期 ${manifest.date || ''}`
+				: '还没有截图';
+
+			if (!images.length) {
+				gallery.innerHTML = '<p class="GalleryState">还没有截图，等待每日任务生成。</p>';
+				return;
+			}
+
+			gallery.innerHTML = images
+				.map(
+					(image) => `
+					<figure class="GalleryItem">
+						<img class="GalleryImage" src="${image.src}" alt="每日排名" loading="lazy" />
+						<figcaption class="GalleryCaption">每日排名</figcaption>
+					</figure>`
+				)
+				.join('');
+		};
+
+		const load = async () => {
+			const gallery = document.getElementById('Gallery');
+			try {
+				const res = await fetch(`${MANIFEST_URL}?v=${Date.now()}`, { cache: 'no-store' });
+				if (!res.ok) throw new Error(`HTTP ${res.status}`);
+				render(await res.json());
+			} catch (error) {
+				document.getElementById('PageMeta').textContent = '加载失败';
+				gallery.innerHTML = '<p class="GalleryState">截图加载失败，请稍后刷新。</p>';
+			}
+		};
+
+		load();
+	</script>
+</body>
+</html>
