@@ -1,9 +1,9 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T21:49:06+08:00",
+  "updatedAt": "2026-12-06T15:58:16.999Z",
   "groups": [
     {
-      "key": "new-pool",
+      "key": "new-gacha",
       "name": "新池跟踪",
       "images": [
         {
@@ -20,6 +20,21 @@
           "key": "day-overseas",
           "src": "images/day-overseas.png",
           "label": "逐日对比 · 外服"
+        },
+        {
+          "key": "day-us",
+          "src": "images/day-us.png",
+          "label": "美服"
+        },
+        {
+          "key": "day-jp",
+          "src": "images/day-jp.png",
+          "label": "日服"
+        },
+        {
+          "key": "day-tw",
+          "src": "images/day-tw.png",
+          "label": "台服"
         }
       ]
     }
