@@ -50,6 +50,21 @@
 			justify-content: center;
 		}
 
+		.GalleryInner {
+			width: 100%;
+			max-width: 680px;
+			display: flex;
+			flex-direction: column;
+			gap: 12px;
+		}
+
+		.ModuleTitle {
+			margin: 0;
+			font-size: 17px;
+			font-weight: 600;
+			color: var(--text);
+		}
+
 		.GalleryItem {
 			width: 100%;
 			max-width: 680px;
@@ -124,9 +139,12 @@
 			gallery.innerHTML = images
 				.map(
 					(image) => `
-					<figure class="GalleryItem">
-						<img class="GalleryImage" src="${image.src}" alt="每日排名" loading="lazy" />
-					</figure>`
+					<div class="GalleryInner">
+						<h2 class="ModuleTitle">新池排名跟踪</h2>
+						<figure class="GalleryItem">
+							<img class="GalleryImage" src="${image.src}" alt="新池排名跟踪" loading="lazy" />
+						</figure>
+					</div>`
 				)
 				.join('');
 		};
