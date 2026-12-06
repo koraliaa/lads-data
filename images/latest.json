@@ -1,13 +1,25 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T20:44:24+08:00",
+  "updatedAt": "2026-12-06T21:49:06+08:00",
   "groups": [
     {
-      "name": "深空 1203日卡 DAY 4",
+      "key": "new-pool",
+      "name": "新池跟踪",
       "images": [
         {
-          "src": "images/2026-12/06-1-1-rank.png",
-          "label": "每日排名"
+          "key": "rank",
+          "src": "images/rank.png",
+          "label": "今日排名"
+        },
+        {
+          "key": "day-cn",
+          "src": "images/day-cn.png",
+          "label": "逐日对比 · 国服"
+        },
+        {
+          "key": "day-overseas",
+          "src": "images/day-overseas.png",
+          "label": "逐日对比 · 外服"
         }
       ]
     }
