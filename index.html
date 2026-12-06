@@ -46,9 +46,13 @@
 			max-width: 1100px;
 			margin: 0 auto;
 			padding: 20px 20px 64px;
+			display: flex;
+			justify-content: center;
 		}
 
 		.GalleryItem {
+			width: 100%;
+			max-width: 680px;
 			margin: 0;
 			background: var(--panel);
 			border: 1px solid var(--border);
@@ -61,13 +65,6 @@
 			display: block;
 			width: 100%;
 			height: auto;
-		}
-
-		.GalleryCaption {
-			padding: 10px 12px;
-			font-size: 13px;
-			color: var(--muted);
-			text-align: center;
 		}
 
 		.GalleryState {
@@ -129,7 +126,6 @@
 					(image) => `
 					<figure class="GalleryItem">
 						<img class="GalleryImage" src="${image.src}" alt="每日排名" loading="lazy" />
-						<figcaption class="GalleryCaption">每日排名</figcaption>
 					</figure>`
 				)
 				.join('');
