@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T15:58:16.999Z",
+  "updatedAt": "2026-12-06T23:58:15+08:00",
   "groups": [
     {
       "key": "new-gacha",
@@ -20,21 +20,17 @@
           "key": "day-overseas",
           "src": "images/day-overseas.png",
           "label": "逐日对比 · 外服"
-        },
+        }
+      ]
+    },
+    {
+      "key": "today-rank",
+      "name": "今日排名",
+      "images": [
         {
-          "key": "day-us",
-          "src": "images/day-us.png",
-          "label": "美服"
-        },
-        {
-          "key": "day-jp",
-          "src": "images/day-jp.png",
-          "label": "日服"
-        },
-        {
-          "key": "day-tw",
-          "src": "images/day-tw.png",
-          "label": "台服"
+          "key": "today-rank",
+          "src": "images/today-rank.png",
+          "label": "单日排名"
         }
       ]
     }
