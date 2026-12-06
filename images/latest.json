@@ -1,6 +1,7 @@
 {
-  "date": "2026-12-06",
-  "updatedAt": "2026-12-06T16:06:58.463Z",
+  "date": "2026-12-07",
+  "updatedAt": "2026-12-07T00:18:07+08:00",
+  "ongoing": true,
   "groups": [
     {
       "key": "new-gacha",
@@ -15,11 +16,6 @@
           "key": "day-cn",
           "src": "images/day-cn.png",
           "label": "逐日对比 · 国服"
-        },
-        {
-          "key": "day-overseas",
-          "src": "images/day-overseas.png",
-          "label": "逐日对比 · 外服"
         },
         {
           "key": "day-us",
