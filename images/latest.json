@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T10:22:50+08:00",
+  "updatedAt": "2026-12-07T10:25:56+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -312,6 +312,80 @@
         {
           "key": "day-rerun-total-global",
           "src": "images/day-rerun-total-global.png",
+          "label": "总流水 · 全球",
+          "metric": "total",
+          "region": "global"
+        }
+      ]
+    },
+    {
+      "key": "gacha-revenue:monthly",
+      "name": "月卡",
+      "kind": "gacha-revenue",
+      "typeKey": "monthly",
+      "schemeId": "scheme-1796609454046",
+      "schemeEventIds": [
+        402,
+        312,
+        285,
+        265,
+        244,
+        233,
+        223,
+        201,
+        166,
+        143,
+        114,
+        96,
+        93,
+        82,
+        45,
+        36,
+        33,
+        9,
+        6,
+        3
+      ],
+      "updatedAt": "2026-12-07T10:25:56+08:00",
+      "images": [
+        {
+          "key": "monthly-first-domestic",
+          "src": "images/monthly-first-domestic.png",
+          "label": "首日流水 · 国服",
+          "metric": "first",
+          "region": "domestic"
+        },
+        {
+          "key": "monthly-first-overseas",
+          "src": "images/monthly-first-overseas.png",
+          "label": "首日流水 · 外服",
+          "metric": "first",
+          "region": "overseas"
+        },
+        {
+          "key": "monthly-first-global",
+          "src": "images/monthly-first-global.png",
+          "label": "首日流水 · 全球",
+          "metric": "first",
+          "region": "global"
+        },
+        {
+          "key": "monthly-total-domestic",
+          "src": "images/monthly-total-domestic.png",
+          "label": "总流水 · 国服",
+          "metric": "total",
+          "region": "domestic"
+        },
+        {
+          "key": "monthly-total-overseas",
+          "src": "images/monthly-total-overseas.png",
+          "label": "总流水 · 外服",
+          "metric": "total",
+          "region": "overseas"
+        },
+        {
+          "key": "monthly-total-global",
+          "src": "images/monthly-total-global.png",
           "label": "总流水 · 全球",
           "metric": "total",
           "region": "global"
