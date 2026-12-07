@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T19:12:10+08:00",
+  "updatedAt": "2026-12-07T19:22:45+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -9,7 +9,7 @@
       "images": [
         {
           "key": "rank",
-          "src": "images/rank.png",
+          "src": "images/20261207-192245/rank.png",
           "label": "今日排名"
         },
         {
@@ -37,7 +37,16 @@
           "src": "images/day-global.png",
           "label": "逐日对比 · 流水"
         }
-      ]
+      ],
+      "schemeId": "scheme-1796574316124",
+      "schemeEventIds": [
+        415,
+        313
+      ],
+      "poolEventIds": [
+        415
+      ],
+      "updatedAt": "2026-12-07T19:22:45+08:00"
     },
     {
       "key": "today-rank",
