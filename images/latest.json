@@ -4,51 +4,6 @@
   "ongoing": true,
   "groups": [
     {
-      "key": "new-gacha",
-      "name": "新池跟踪",
-      "images": [
-        {
-          "key": "rank",
-          "src": "images/20261207-192245/rank.png",
-          "label": "今日排名"
-        },
-        {
-          "key": "day-cn",
-          "src": "images/day-cn.png",
-          "label": "逐日对比 · 国服"
-        },
-        {
-          "key": "day-us",
-          "src": "images/day-us.png",
-          "label": "美服"
-        },
-        {
-          "key": "day-jp",
-          "src": "images/day-jp.png",
-          "label": "日服"
-        },
-        {
-          "key": "day-tw",
-          "src": "images/day-tw.png",
-          "label": "台服"
-        },
-        {
-          "key": "day-global",
-          "src": "images/day-global.png",
-          "label": "逐日对比 · 流水"
-        }
-      ],
-      "schemeId": "scheme-1796574316124",
-      "schemeEventIds": [
-        415,
-        313
-      ],
-      "poolEventIds": [
-        415
-      ],
-      "updatedAt": "2026-12-07T19:22:45+08:00"
-    },
-    {
       "key": "today-rank",
       "name": "今日排名",
       "images": [
@@ -618,6 +573,52 @@
           "src": "images/20261207-203004/companion-monthly-overlaps.png",
           "label": "期间其他活动"
         }
+      ]
+    },
+    {
+      "key": "new-gacha:scheme-1796574316124",
+      "name": "1203日卡",
+      "images": [
+        {
+          "key": "rank",
+          "src": "images/20261207-192245/rank.png",
+          "label": "今日排名"
+        },
+        {
+          "key": "day-cn",
+          "src": "images/day-cn.png",
+          "label": "逐日对比 · 国服"
+        },
+        {
+          "key": "day-us",
+          "src": "images/day-us.png",
+          "label": "美服"
+        },
+        {
+          "key": "day-jp",
+          "src": "images/day-jp.png",
+          "label": "日服"
+        },
+        {
+          "key": "day-tw",
+          "src": "images/day-tw.png",
+          "label": "台服"
+        },
+        {
+          "key": "day-global",
+          "src": "images/day-global.png",
+          "label": "逐日对比 · 流水"
+        }
+      ],
+      "updatedAt": "2026-12-07T19:22:45+08:00",
+      "schemeId": "scheme-1796574316124",
+      "schemeName": "1203日卡",
+      "schemeEventIds": [
+        415,
+        313
+      ],
+      "poolEventIds": [
+        415
       ]
     }
   ],
