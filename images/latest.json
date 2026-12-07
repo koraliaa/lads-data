@@ -50,5 +50,71 @@
         }
       ]
     }
+  ],
+  "modules": [
+    {
+      "key": "new-gacha",
+      "title": "新池跟踪",
+      "kind": "new-gacha"
+    },
+    {
+      "key": "gacha-compare",
+      "title": "卡池对比",
+      "kind": "gacha-compare",
+      "entries": [
+        {
+          "key": "first-total",
+          "title": "首日 / 总流水对比",
+          "kind": "gacha-revenue",
+          "types": [
+            {
+              "key": "day",
+              "title": "日卡",
+              "order": 0
+            },
+            {
+              "key": "mixed",
+              "title": "混池",
+              "order": 1
+            },
+            {
+              "key": "birthday",
+              "title": "生日卡",
+              "order": 2
+            },
+            {
+              "key": "monthly",
+              "title": "月卡",
+              "order": 3
+            },
+            {
+              "key": "companion-monthly",
+              "title": "伴生月卡",
+              "order": 4
+            },
+            {
+              "key": "day-rerun",
+              "title": "日卡复刻",
+              "order": 5
+            },
+            {
+              "key": "mixed-rerun",
+              "title": "混池复刻",
+              "order": 6
+            },
+            {
+              "key": "monthly-rerun",
+              "title": "月卡复刻",
+              "order": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "today-rank",
+      "title": "今日排名",
+      "kind": "today-rank"
+    }
   ]
 }
