@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T00:49:47+08:00",
+  "updatedAt": "2026-12-08T01:26:23+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -252,6 +252,70 @@
       ],
       "updatedAt": "2026-12-08T00:49:47+08:00",
       "images": []
+    },
+    {
+      "key": "gacha-revenue:type-2",
+      "name": "2025月卡",
+      "kind": "gacha-revenue",
+      "typeKey": "type-2",
+      "schemeId": "scheme-1796664015258",
+      "schemeEventIds": [
+        233,
+        223,
+        201,
+        166,
+        143
+      ],
+      "updatedAt": "2026-12-08T01:26:23+08:00",
+      "images": [
+        {
+          "key": "type-2-first-domestic",
+          "src": "images/20261208-012623/type-2-first-domestic.png",
+          "label": "首日流水 · 国服",
+          "metric": "first",
+          "region": "domestic"
+        },
+        {
+          "key": "type-2-first-overseas",
+          "src": "images/20261208-012623/type-2-first-overseas.png",
+          "label": "首日流水 · 外服",
+          "metric": "first",
+          "region": "overseas"
+        },
+        {
+          "key": "type-2-first-global",
+          "src": "images/20261208-012623/type-2-first-global.png",
+          "label": "首日流水 · 全球",
+          "metric": "first",
+          "region": "global"
+        },
+        {
+          "key": "type-2-total-domestic",
+          "src": "images/20261208-012623/type-2-total-domestic.png",
+          "label": "总流水 · 国服",
+          "metric": "total",
+          "region": "domestic"
+        },
+        {
+          "key": "type-2-total-overseas",
+          "src": "images/20261208-012623/type-2-total-overseas.png",
+          "label": "总流水 · 外服",
+          "metric": "total",
+          "region": "overseas"
+        },
+        {
+          "key": "type-2-total-global",
+          "src": "images/20261208-012623/type-2-total-global.png",
+          "label": "总流水 · 全球",
+          "metric": "total",
+          "region": "global"
+        },
+        {
+          "key": "type-2-overlaps",
+          "src": "images/20261208-012623/type-2-overlaps.png",
+          "label": "期间其他活动"
+        }
+      ]
     }
   ],
   "modules": [
