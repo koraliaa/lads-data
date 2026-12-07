@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T21:18:03+08:00",
+  "updatedAt": "2026-12-07T22:20:26+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -362,9 +362,9 @@
   ],
   "watermarkText": "豆瓣小组@极光日记",
   "data": {
-    "events": "data/20261207-185349/lysk-events.bin",
-    "revenue": "data/20261207-185349/lysk-revenue.bin",
-    "updatedAt": "2026-12-07T18:53:49+08:00",
+    "events": "data/20261207-222026/lysk-events.bin",
+    "revenue": "data/20261207-222026/lysk-revenue.bin",
+    "updatedAt": "2026-12-07T22:20:26+08:00",
     "version": 1
   }
 }
