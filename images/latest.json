@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T03:40:09+08:00",
+  "updatedAt": "2026-12-08T06:40:08+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -9,7 +9,7 @@
       "images": [
         {
           "key": "today-rank",
-          "src": "images/20261208-034009/today-rank.png",
+          "src": "images/20261208-064008/today-rank.png",
           "label": "单日排名"
         }
       ]
@@ -197,7 +197,7 @@
       "images": [
         {
           "key": "rank",
-          "src": "images/20261208-034009/rank.png",
+          "src": "images/20261208-064008/rank.png",
           "label": "今日排名"
         },
         {
@@ -226,7 +226,7 @@
           "label": "逐日对比 · 流水"
         }
       ],
-      "updatedAt": "2026-12-08T03:40:06+08:00",
+      "updatedAt": "2026-12-08T06:40:06+08:00",
       "schemeId": "scheme-1796574316124",
       "schemeName": "1203日卡",
       "schemeEventIds": [
