@@ -271,49 +271,54 @@
           "kind": "gacha-revenue",
           "types": [
             {
-              "key": "monthly-rerun",
-              "title": "月卡复刻",
+              "key": "type-2",
+              "title": "2025月卡",
               "order": 0
-            },
-            {
-              "key": "type-1",
-              "title": "2026月卡",
-              "order": 1
-            },
-            {
-              "key": "day",
-              "title": "日卡",
-              "order": 2
-            },
-            {
-              "key": "mixed",
-              "title": "混池",
-              "order": 3
-            },
-            {
-              "key": "birthday",
-              "title": "生日卡",
-              "order": 4
-            },
-            {
-              "key": "monthly",
-              "title": "月卡",
-              "order": 5
-            },
-            {
-              "key": "day-rerun",
-              "title": "日卡复刻",
-              "order": 6
-            },
-            {
-              "key": "mixed-rerun",
-              "title": "混池复刻",
-              "order": 7
             },
             {
               "key": "companion-monthly",
               "title": "伴生月卡",
+              "order": 1
+            },
+            {
+              "key": "mixed",
+              "title": "混池",
+              "order": 2
+            },
+            {
+              "key": "type-1",
+              "title": "2026月卡",
+              "order": 3
+            },
+            {
+              "key": "monthly-rerun",
+              "title": "月卡复刻",
+              "order": 4
+            },
+            {
+              "key": "day",
+              "title": "日卡",
+              "order": 5
+            },
+            {
+              "key": "birthday",
+              "title": "生日卡",
+              "order": 6
+            },
+            {
+              "key": "day-rerun",
+              "title": "日卡复刻",
+              "order": 7
+            },
+            {
+              "key": "mixed-rerun",
+              "title": "混池复刻",
               "order": 8
+            },
+            {
+              "key": "monthly",
+              "title": "月卡",
+              "order": 9
             }
           ]
         },
