@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T12:24:36+08:00",
+  "updatedAt": "2026-12-07T12:37:03+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -70,7 +70,7 @@
         32,
         415
       ],
-      "updatedAt": "2026-12-07T09:46:54+08:00",
+      "updatedAt": "2026-12-07T04:36:59.936Z",
       "images": [
         {
           "key": "day-first-domestic",
@@ -113,6 +113,11 @@
           "label": "总流水 · 全球",
           "metric": "total",
           "region": "global"
+        },
+        {
+          "key": "day-overlaps",
+          "src": "images/day-overlaps.png",
+          "label": "期间其他活动"
         }
       ]
     },
@@ -142,7 +147,7 @@
         23,
         7
       ],
-      "updatedAt": "2026-12-07T09:47:44+08:00",
+      "updatedAt": "2026-12-07T04:37:00.485Z",
       "images": [
         {
           "key": "mixed-first-domestic",
@@ -185,6 +190,11 @@
           "label": "总流水 · 全球",
           "metric": "total",
           "region": "global"
+        },
+        {
+          "key": "mixed-overlaps",
+          "src": "images/mixed-overlaps.png",
+          "label": "期间其他活动"
         }
       ]
     },
@@ -209,7 +219,7 @@
         75,
         12
       ],
-      "updatedAt": "2026-12-07T10:16:06+08:00",
+      "updatedAt": "2026-12-07T04:37:00.907Z",
       "images": [
         {
           "key": "birthday-first-domestic",
@@ -252,6 +262,11 @@
           "label": "总流水 · 全球",
           "metric": "total",
           "region": "global"
+        },
+        {
+          "key": "birthday-overlaps",
+          "src": "images/birthday-overlaps.png",
+          "label": "期间其他活动"
         }
       ]
     },
@@ -272,7 +287,7 @@
         153,
         149
       ],
-      "updatedAt": "2026-12-07T10:22:50+08:00",
+      "updatedAt": "2026-12-07T04:37:01.800Z",
       "images": [
         {
           "key": "day-rerun-first-domestic",
@@ -315,6 +330,11 @@
           "label": "总流水 · 全球",
           "metric": "total",
           "region": "global"
+        },
+        {
+          "key": "day-rerun-overlaps",
+          "src": "images/day-rerun-overlaps.png",
+          "label": "期间其他活动"
         }
       ]
     },
@@ -346,7 +366,7 @@
         6,
         3
       ],
-      "updatedAt": "2026-12-07T10:25:56+08:00",
+      "updatedAt": "2026-12-07T04:37:01.368Z",
       "images": [
         {
           "key": "monthly-first-domestic",
@@ -389,6 +409,11 @@
           "label": "总流水 · 全球",
           "metric": "total",
           "region": "global"
+        },
+        {
+          "key": "monthly-overlaps",
+          "src": "images/monthly-overlaps.png",
+          "label": "期间其他活动"
         }
       ]
     },
@@ -406,7 +431,7 @@
         267,
         203
       ],
-      "updatedAt": "2026-12-07T10:29:29+08:00",
+      "updatedAt": "2026-12-07T04:37:02.270Z",
       "images": [
         {
           "key": "mixed-rerun-first-domestic",
@@ -449,6 +474,11 @@
           "label": "总流水 · 全球",
           "metric": "total",
           "region": "global"
+        },
+        {
+          "key": "mixed-rerun-overlaps",
+          "src": "images/mixed-rerun-overlaps.png",
+          "label": "期间其他活动"
         }
       ]
     },
@@ -469,7 +499,7 @@
         232,
         220
       ],
-      "updatedAt": "2026-12-07T10:41:42+08:00",
+      "updatedAt": "2026-12-07T04:37:02.721Z",
       "images": [
         {
           "key": "monthly-rerun-first-domestic",
@@ -512,6 +542,11 @@
           "label": "总流水 · 全球",
           "metric": "total",
           "region": "global"
+        },
+        {
+          "key": "monthly-rerun-overlaps",
+          "src": "images/monthly-rerun-overlaps.png",
+          "label": "期间其他活动"
         }
       ]
     },
@@ -525,7 +560,7 @@
         126,
         63
       ],
-      "updatedAt": "2026-12-07T11:11:32+08:00",
+      "updatedAt": "2026-12-07T04:37:03.150Z",
       "images": [
         {
           "key": "companion-monthly-first-domestic",
@@ -568,6 +603,11 @@
           "label": "总流水 · 全球",
           "metric": "total",
           "region": "global"
+        },
+        {
+          "key": "companion-monthly-overlaps",
+          "src": "images/companion-monthly-overlaps.png",
+          "label": "期间其他活动"
         }
       ]
     }
