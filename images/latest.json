@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T18:30:49+08:00",
+  "updatedAt": "2026-12-07T18:46:43+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -147,53 +147,53 @@
         23,
         7
       ],
-      "updatedAt": "2026-12-07T04:37:00.485Z",
+      "updatedAt": "2026-12-07T18:46:43+08:00",
       "images": [
         {
           "key": "mixed-first-domestic",
-          "src": "images/mixed-first-domestic.png",
+          "src": "images/20261207-184643/mixed-first-domestic.png",
           "label": "首日流水 · 国服",
           "metric": "first",
           "region": "domestic"
         },
         {
           "key": "mixed-first-overseas",
-          "src": "images/mixed-first-overseas.png",
+          "src": "images/20261207-184643/mixed-first-overseas.png",
           "label": "首日流水 · 外服",
           "metric": "first",
           "region": "overseas"
         },
         {
           "key": "mixed-first-global",
-          "src": "images/mixed-first-global.png",
+          "src": "images/20261207-184643/mixed-first-global.png",
           "label": "首日流水 · 全球",
           "metric": "first",
           "region": "global"
         },
         {
           "key": "mixed-total-domestic",
-          "src": "images/mixed-total-domestic.png",
+          "src": "images/20261207-184643/mixed-total-domestic.png",
           "label": "总流水 · 国服",
           "metric": "total",
           "region": "domestic"
         },
         {
           "key": "mixed-total-overseas",
-          "src": "images/mixed-total-overseas.png",
+          "src": "images/20261207-184643/mixed-total-overseas.png",
           "label": "总流水 · 外服",
           "metric": "total",
           "region": "overseas"
         },
         {
           "key": "mixed-total-global",
-          "src": "images/mixed-total-global.png",
+          "src": "images/20261207-184643/mixed-total-global.png",
           "label": "总流水 · 全球",
           "metric": "total",
           "region": "global"
         },
         {
           "key": "mixed-overlaps",
-          "src": "images/mixed-overlaps.png",
+          "src": "images/20261207-184643/mixed-overlaps.png",
           "label": "期间其他活动"
         }
       ]
@@ -680,9 +680,9 @@
   ],
   "watermarkText": "豆瓣小组@极光日记",
   "data": {
-    "events": "data/20261207-183049/lysk-events.bin",
-    "revenue": "data/20261207-183049/lysk-revenue.bin",
-    "updatedAt": "2026-12-07T18:30:49+08:00",
+    "events": "data/20261207-184643/lysk-events.bin",
+    "revenue": "data/20261207-184643/lysk-revenue.bin",
+    "updatedAt": "2026-12-07T18:46:43+08:00",
     "version": 1
   }
 }
