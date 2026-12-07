@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T09:46:54+08:00",
+  "updatedAt": "2026-12-07T09:47:44+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -110,6 +110,78 @@
         {
           "key": "day-total-global",
           "src": "images/day-total-global.png",
+          "label": "总流水 · 全球",
+          "metric": "total",
+          "region": "global"
+        }
+      ]
+    },
+    {
+      "key": "gacha-revenue:mixed",
+      "name": "混池",
+      "kind": "gacha-revenue",
+      "typeKey": "mixed",
+      "schemeId": "scheme-1795782185237",
+      "schemeEventIds": [
+        409,
+        322,
+        296,
+        276,
+        253,
+        237,
+        219,
+        192,
+        181,
+        154,
+        132,
+        116,
+        103,
+        86,
+        71,
+        54,
+        23,
+        7
+      ],
+      "updatedAt": "2026-12-07T09:47:44+08:00",
+      "images": [
+        {
+          "key": "mixed-first-domestic",
+          "src": "images/mixed-first-domestic.png",
+          "label": "首日流水 · 国服",
+          "metric": "first",
+          "region": "domestic"
+        },
+        {
+          "key": "mixed-first-overseas",
+          "src": "images/mixed-first-overseas.png",
+          "label": "首日流水 · 外服",
+          "metric": "first",
+          "region": "overseas"
+        },
+        {
+          "key": "mixed-first-global",
+          "src": "images/mixed-first-global.png",
+          "label": "首日流水 · 全球",
+          "metric": "first",
+          "region": "global"
+        },
+        {
+          "key": "mixed-total-domestic",
+          "src": "images/mixed-total-domestic.png",
+          "label": "总流水 · 国服",
+          "metric": "total",
+          "region": "domestic"
+        },
+        {
+          "key": "mixed-total-overseas",
+          "src": "images/mixed-total-overseas.png",
+          "label": "总流水 · 外服",
+          "metric": "total",
+          "region": "overseas"
+        },
+        {
+          "key": "mixed-total-global",
+          "src": "images/mixed-total-global.png",
           "label": "总流水 · 全球",
           "metric": "total",
           "region": "global"
