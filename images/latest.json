@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T09:42:35+08:00",
+  "updatedAt": "2026-12-07T09:46:54+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -47,6 +47,72 @@
           "key": "today-rank",
           "src": "images/today-rank.png",
           "label": "单日排名"
+        }
+      ]
+    },
+    {
+      "key": "gacha-revenue:day",
+      "name": "日卡",
+      "kind": "gacha-revenue",
+      "typeKey": "day",
+      "schemeId": "scheme-1796219805683",
+      "schemeEventIds": [
+        313,
+        268,
+        231,
+        204,
+        185,
+        173,
+        147,
+        111,
+        52,
+        42,
+        32,
+        415
+      ],
+      "updatedAt": "2026-12-07T09:46:54+08:00",
+      "images": [
+        {
+          "key": "day-first-domestic",
+          "src": "images/day-first-domestic.png",
+          "label": "首日流水 · 国服",
+          "metric": "first",
+          "region": "domestic"
+        },
+        {
+          "key": "day-first-overseas",
+          "src": "images/day-first-overseas.png",
+          "label": "首日流水 · 外服",
+          "metric": "first",
+          "region": "overseas"
+        },
+        {
+          "key": "day-first-global",
+          "src": "images/day-first-global.png",
+          "label": "首日流水 · 全球",
+          "metric": "first",
+          "region": "global"
+        },
+        {
+          "key": "day-total-domestic",
+          "src": "images/day-total-domestic.png",
+          "label": "总流水 · 国服",
+          "metric": "total",
+          "region": "domestic"
+        },
+        {
+          "key": "day-total-overseas",
+          "src": "images/day-total-overseas.png",
+          "label": "总流水 · 外服",
+          "metric": "total",
+          "region": "overseas"
+        },
+        {
+          "key": "day-total-global",
+          "src": "images/day-total-global.png",
+          "label": "总流水 · 全球",
+          "metric": "total",
+          "region": "global"
         }
       ]
     }
