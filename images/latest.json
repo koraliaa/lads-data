@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T12:39:38+08:00",
+  "updatedAt": "2026-12-07T13:53:22+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -677,5 +677,12 @@
       "title": "今日排名",
       "kind": "today-rank"
     }
-  ]
+  ],
+  "watermarkText": "豆瓣@297114689整理，仅限敖尹推使用",
+  "data": {
+    "events": "data/lysk-events.bin",
+    "revenue": "data/lysk-revenue.bin",
+    "updatedAt": "2026-12-07T13:53:22+08:00",
+    "version": 1
+  }
 }
