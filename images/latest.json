@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T09:47:44+08:00",
+  "updatedAt": "2026-12-07T10:16:06+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -182,6 +182,73 @@
         {
           "key": "mixed-total-global",
           "src": "images/mixed-total-global.png",
+          "label": "总流水 · 全球",
+          "metric": "total",
+          "region": "global"
+        }
+      ]
+    },
+    {
+      "key": "gacha-revenue:birthday",
+      "name": "生日卡",
+      "kind": "gacha-revenue",
+      "typeKey": "birthday",
+      "schemeId": "scheme-1796609282776",
+      "schemeEventIds": [
+        342,
+        318,
+        291,
+        273,
+        261,
+        211,
+        193,
+        171,
+        152,
+        141,
+        92,
+        75,
+        12
+      ],
+      "updatedAt": "2026-12-07T10:16:06+08:00",
+      "images": [
+        {
+          "key": "birthday-first-domestic",
+          "src": "images/birthday-first-domestic.png",
+          "label": "首日流水 · 国服",
+          "metric": "first",
+          "region": "domestic"
+        },
+        {
+          "key": "birthday-first-overseas",
+          "src": "images/birthday-first-overseas.png",
+          "label": "首日流水 · 外服",
+          "metric": "first",
+          "region": "overseas"
+        },
+        {
+          "key": "birthday-first-global",
+          "src": "images/birthday-first-global.png",
+          "label": "首日流水 · 全球",
+          "metric": "first",
+          "region": "global"
+        },
+        {
+          "key": "birthday-total-domestic",
+          "src": "images/birthday-total-domestic.png",
+          "label": "总流水 · 国服",
+          "metric": "total",
+          "region": "domestic"
+        },
+        {
+          "key": "birthday-total-overseas",
+          "src": "images/birthday-total-overseas.png",
+          "label": "总流水 · 外服",
+          "metric": "total",
+          "region": "overseas"
+        },
+        {
+          "key": "birthday-total-global",
+          "src": "images/birthday-total-global.png",
           "label": "总流水 · 全球",
           "metric": "total",
           "region": "global"
