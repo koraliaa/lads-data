@@ -293,6 +293,11 @@
               "key": "companion-monthly",
               "title": "伴生月卡",
               "order": 7
+            },
+            {
+              "key": "type-1",
+              "title": "2026月卡",
+              "order": 8
             }
           ]
         },
