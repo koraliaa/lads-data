@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T11:05:03+08:00",
+  "updatedAt": "2026-12-07T11:11:32+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -509,6 +509,62 @@
         {
           "key": "monthly-rerun-total-global",
           "src": "images/monthly-rerun-total-global.png",
+          "label": "总流水 · 全球",
+          "metric": "total",
+          "region": "global"
+        }
+      ]
+    },
+    {
+      "key": "gacha-revenue:companion-monthly",
+      "name": "伴生月卡",
+      "kind": "gacha-revenue",
+      "typeKey": "companion-monthly",
+      "schemeId": "scheme-1796609480917",
+      "schemeEventIds": [
+        126,
+        63
+      ],
+      "updatedAt": "2026-12-07T11:11:32+08:00",
+      "images": [
+        {
+          "key": "companion-monthly-first-domestic",
+          "src": "images/companion-monthly-first-domestic.png",
+          "label": "首日流水 · 国服",
+          "metric": "first",
+          "region": "domestic"
+        },
+        {
+          "key": "companion-monthly-first-overseas",
+          "src": "images/companion-monthly-first-overseas.png",
+          "label": "首日流水 · 外服",
+          "metric": "first",
+          "region": "overseas"
+        },
+        {
+          "key": "companion-monthly-first-global",
+          "src": "images/companion-monthly-first-global.png",
+          "label": "首日流水 · 全球",
+          "metric": "first",
+          "region": "global"
+        },
+        {
+          "key": "companion-monthly-total-domestic",
+          "src": "images/companion-monthly-total-domestic.png",
+          "label": "总流水 · 国服",
+          "metric": "total",
+          "region": "domestic"
+        },
+        {
+          "key": "companion-monthly-total-overseas",
+          "src": "images/companion-monthly-total-overseas.png",
+          "label": "总流水 · 外服",
+          "metric": "total",
+          "region": "overseas"
+        },
+        {
+          "key": "companion-monthly-total-global",
+          "src": "images/companion-monthly-total-global.png",
           "label": "总流水 · 全球",
           "metric": "total",
           "region": "global"
