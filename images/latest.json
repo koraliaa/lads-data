@@ -544,76 +544,8 @@
       ]
     },
     {
-      "key": "gacha-revenue:companion-monthly",
-      "name": "伴生月卡",
-      "kind": "gacha-revenue",
-      "typeKey": "companion-monthly",
-      "schemeId": "scheme-1796609480917",
-      "schemeEventIds": [
-        126,
-        63
-      ],
-      "updatedAt": "2026-12-08T14:03:09+08:00",
-      "images": [
-        {
-          "key": "companion-monthly-first-domestic",
-          "src": "images/20261208-140309/companion-monthly-first-domestic.webp",
-          "label": "首日流水 · 国服",
-          "metric": "first",
-          "region": "domestic",
-          "download": "images/20261208-140309/companion-monthly-first-domestic.png"
-        },
-        {
-          "key": "companion-monthly-first-overseas",
-          "src": "images/20261208-140309/companion-monthly-first-overseas.webp",
-          "label": "首日流水 · 外服",
-          "metric": "first",
-          "region": "overseas",
-          "download": "images/20261208-140309/companion-monthly-first-overseas.png"
-        },
-        {
-          "key": "companion-monthly-first-global",
-          "src": "images/20261208-140309/companion-monthly-first-global.webp",
-          "label": "首日流水 · 全球",
-          "metric": "first",
-          "region": "global",
-          "download": "images/20261208-140309/companion-monthly-first-global.png"
-        },
-        {
-          "key": "companion-monthly-total-domestic",
-          "src": "images/20261208-140309/companion-monthly-total-domestic.webp",
-          "label": "总流水 · 国服",
-          "metric": "total",
-          "region": "domestic",
-          "download": "images/20261208-140309/companion-monthly-total-domestic.png"
-        },
-        {
-          "key": "companion-monthly-total-overseas",
-          "src": "images/20261208-140309/companion-monthly-total-overseas.webp",
-          "label": "总流水 · 外服",
-          "metric": "total",
-          "region": "overseas",
-          "download": "images/20261208-140309/companion-monthly-total-overseas.png"
-        },
-        {
-          "key": "companion-monthly-total-global",
-          "src": "images/20261208-140309/companion-monthly-total-global.webp",
-          "label": "总流水 · 全球",
-          "metric": "total",
-          "region": "global",
-          "download": "images/20261208-140309/companion-monthly-total-global.png"
-        },
-        {
-          "key": "companion-monthly-overlaps",
-          "src": "images/20261208-140309/companion-monthly-overlaps.webp",
-          "label": "期间其他活动",
-          "download": "images/20261208-140309/companion-monthly-overlaps.png"
-        }
-      ]
-    },
-    {
       "key": "gacha-revenue:type-1",
-      "name": "2026月卡",
+      "name": "26月卡",
       "kind": "gacha-revenue",
       "typeKey": "type-1",
       "schemeId": "scheme-1796662117368",
@@ -684,7 +616,7 @@
     },
     {
       "key": "gacha-revenue:type-2",
-      "name": "2025月卡",
+      "name": "25月卡",
       "kind": "gacha-revenue",
       "typeKey": "type-2",
       "schemeId": "scheme-1796664015258",
