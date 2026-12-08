@@ -14,14 +14,193 @@
           "key": "first-total",
           "title": "首日 / 总流水对比",
           "kind": "gacha-revenue",
-          "types": []
+          "types": [
+            {
+              "key": "mixed",
+              "title": "混池",
+              "order": 0
+            },
+            {
+              "key": "day",
+              "title": "☀️日卡",
+              "order": 1
+            },
+            {
+              "key": "birthday",
+              "title": "🎂生日卡",
+              "order": 2
+            },
+            {
+              "key": "monthly",
+              "title": "月卡",
+              "order": 3
+            },
+            {
+              "key": "companion-monthly",
+              "title": "伴生月卡",
+              "order": 4
+            },
+            {
+              "key": "mixed-rerun",
+              "title": "混池复刻",
+              "order": 5
+            },
+            {
+              "key": "day-rerun",
+              "title": "☀️日卡复刻",
+              "order": 6
+            },
+            {
+              "key": "monthly-rerun",
+              "title": "月卡复刻",
+              "order": 7
+            },
+            {
+              "key": "type-4",
+              "title": "26混池",
+              "order": 8
+            },
+            {
+              "key": "type-5",
+              "title": "25混池",
+              "order": 9
+            },
+            {
+              "key": "type-6",
+              "title": "24混池",
+              "order": 10
+            },
+            {
+              "key": "type-7",
+              "title": "☀️3.0日卡",
+              "order": 11
+            },
+            {
+              "key": "type-3",
+              "title": "☀️2.0日卡",
+              "order": 12
+            },
+            {
+              "key": "type-8",
+              "title": "☀️1.0日卡",
+              "order": 13
+            },
+            {
+              "key": "type-9",
+              "title": "🎂26生日",
+              "order": 14
+            },
+            {
+              "key": "type-10",
+              "title": "🎂25生日",
+              "order": 15
+            },
+            {
+              "key": "type-11",
+              "title": "🎂24生日",
+              "order": 16
+            },
+            {
+              "key": "type-1",
+              "title": "26月卡",
+              "order": 17
+            },
+            {
+              "key": "type-2",
+              "title": "25月卡",
+              "order": 18
+            },
+            {
+              "key": "type-12",
+              "title": "24月卡",
+              "order": 19
+            },
+            {
+              "key": "type-15",
+              "title": "沈星回生日&月卡",
+              "order": 20
+            },
+            {
+              "key": "type-16",
+              "title": "黎深生日&月卡",
+              "order": 21
+            },
+            {
+              "key": "type-17",
+              "title": "祁煜生日&月卡",
+              "order": 22
+            },
+            {
+              "key": "type-18",
+              "title": "秦彻生日&月卡",
+              "order": 23
+            },
+            {
+              "key": "type-19",
+              "title": "夏以昼生日&月卡",
+              "order": 24
+            },
+            {
+              "key": "type-13",
+              "title": "☀️沈星回日卡",
+              "order": 25
+            },
+            {
+              "key": "type-20",
+              "title": "☀️黎深日卡",
+              "order": 26
+            },
+            {
+              "key": "type-14",
+              "title": "☀️祁煜日卡",
+              "order": 27
+            },
+            {
+              "key": "type-21",
+              "title": "☀️秦彻日卡",
+              "order": 28
+            },
+            {
+              "key": "type-22",
+              "title": "☀️夏以昼日卡",
+              "order": 29
+            }
+          ]
         },
         {
           "key": "daily",
           "title": "逐日对比",
           "kind": "gacha-daily",
           "subtitle": "排名、流水",
-          "presets": []
+          "presets": [
+            {
+              "key": "preset-1",
+              "title": "🐷近2次日卡",
+              "order": 0,
+              "eventIds": [
+                415,
+                185
+              ]
+            },
+            {
+              "key": "preset-2",
+              "title": "🐟近2次日卡",
+              "order": 1,
+              "eventIds": [
+                313,
+                173
+              ]
+            },
+            {
+              "key": "preset-3",
+              "title": "近2次日卡",
+              "order": 2,
+              "eventIds": [
+                415,
+                313
+              ]
+            }
+          ]
         },
         {
           "key": "decay",
