@@ -111,7 +111,7 @@
     },
     {
       "key": "revenue",
-      "title": "流水月度分析",
+      "title": "月度流水总览",
       "kind": "revenue-monthly",
       "meta": "月度走势与明细"
     }
