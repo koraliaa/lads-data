@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T06:40:08+08:00",
+  "updatedAt": "2026-12-08T08:15:27+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -412,8 +412,9 @@
   "data": {
     "events": "data/20261207-222808/lysk-events.bin",
     "revenue": "data/20261207-222808/lysk-revenue.bin",
-    "updatedAt": "2026-12-07T22:48:39+08:00",
+    "updatedAt": "2026-12-08T08:15:27+08:00",
     "version": 1,
-    "ranks": "data/20261207-224839/lysk-ranks.bin"
+    "ranks": "data/20261207-224839/lysk-ranks.bin",
+    "monthly": "data/20261208-081527/lysk-monthly.bin"
   }
 }
