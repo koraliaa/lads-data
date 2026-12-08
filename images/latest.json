@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T12:16:09+08:00",
+  "updatedAt": "2026-12-08T13:59:17+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -34,8 +34,56 @@
         32,
         415
       ],
-      "updatedAt": "2026-12-07T18:30:49+08:00",
-      "images": []
+      "updatedAt": "2026-12-08T13:59:17+08:00",
+      "images": [
+        {
+          "key": "day-first-domestic",
+          "src": "images/20261208-135917/day-first-domestic.png",
+          "label": "首日流水 · 国服",
+          "metric": "first",
+          "region": "domestic"
+        },
+        {
+          "key": "day-first-overseas",
+          "src": "images/20261208-135917/day-first-overseas.png",
+          "label": "首日流水 · 外服",
+          "metric": "first",
+          "region": "overseas"
+        },
+        {
+          "key": "day-first-global",
+          "src": "images/20261208-135917/day-first-global.png",
+          "label": "首日流水 · 全球",
+          "metric": "first",
+          "region": "global"
+        },
+        {
+          "key": "day-total-domestic",
+          "src": "images/20261208-135917/day-total-domestic.png",
+          "label": "总流水 · 国服",
+          "metric": "total",
+          "region": "domestic"
+        },
+        {
+          "key": "day-total-overseas",
+          "src": "images/20261208-135917/day-total-overseas.png",
+          "label": "总流水 · 外服",
+          "metric": "total",
+          "region": "overseas"
+        },
+        {
+          "key": "day-total-global",
+          "src": "images/20261208-135917/day-total-global.png",
+          "label": "总流水 · 全球",
+          "metric": "total",
+          "region": "global"
+        },
+        {
+          "key": "day-overlaps",
+          "src": "images/20261208-135917/day-overlaps.png",
+          "label": "期间其他活动"
+        }
+      ]
     },
     {
       "key": "gacha-revenue:mixed",
