@@ -116,19 +116,54 @@
               "order": 19
             },
             {
+              "key": "type-15",
+              "title": "沈星回生日&月卡",
+              "order": 20
+            },
+            {
+              "key": "type-16",
+              "title": "黎深生日&月卡",
+              "order": 21
+            },
+            {
+              "key": "type-17",
+              "title": "祁煜生日&月卡",
+              "order": 22
+            },
+            {
+              "key": "type-18",
+              "title": "秦彻生日&月卡",
+              "order": 23
+            },
+            {
+              "key": "type-19",
+              "title": "夏以昼生日&月卡",
+              "order": 24
+            },
+            {
               "key": "type-13",
               "title": "沈星回日卡",
-              "order": 20
+              "order": 25
+            },
+            {
+              "key": "type-20",
+              "title": "黎深日卡",
+              "order": 26
             },
             {
               "key": "type-14",
               "title": "祁煜日卡",
-              "order": 21
+              "order": 27
             },
             {
-              "key": "type-15",
-              "title": "沈星回生日&月卡",
-              "order": 22
+              "key": "type-21",
+              "title": "秦彻日卡",
+              "order": 28
+            },
+            {
+              "key": "type-22",
+              "title": "夏以昼日卡",
+              "order": 29
             }
           ]
         },
