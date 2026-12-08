@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T15:21:08+08:00",
+  "updatedAt": "2026-12-08T16:58:00+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -35,61 +35,54 @@
         32,
         415
       ],
-      "updatedAt": "2026-12-08T13:59:17+08:00",
+      "updatedAt": "2026-12-08T16:57:36+08:00",
       "images": [
         {
           "key": "day-first-domestic",
-          "src": "images/20261208-135917/day-first-domestic.webp",
+          "src": "images/20261208-165800/day-first-domestic.png",
           "label": "首日流水 · 国服",
           "metric": "first",
-          "region": "domestic",
-          "download": "images/20261208-135917/day-first-domestic.png"
+          "region": "domestic"
         },
         {
           "key": "day-first-overseas",
-          "src": "images/20261208-135917/day-first-overseas.webp",
+          "src": "images/20261208-165800/day-first-overseas.png",
           "label": "首日流水 · 外服",
           "metric": "first",
-          "region": "overseas",
-          "download": "images/20261208-135917/day-first-overseas.png"
+          "region": "overseas"
         },
         {
           "key": "day-first-global",
-          "src": "images/20261208-135917/day-first-global.webp",
+          "src": "images/20261208-165800/day-first-global.png",
           "label": "首日流水 · 全球",
           "metric": "first",
-          "region": "global",
-          "download": "images/20261208-135917/day-first-global.png"
+          "region": "global"
         },
         {
           "key": "day-total-domestic",
-          "src": "images/20261208-135917/day-total-domestic.webp",
+          "src": "images/20261208-165800/day-total-domestic.png",
           "label": "总流水 · 国服",
           "metric": "total",
-          "region": "domestic",
-          "download": "images/20261208-135917/day-total-domestic.png"
+          "region": "domestic"
         },
         {
           "key": "day-total-overseas",
-          "src": "images/20261208-135917/day-total-overseas.webp",
+          "src": "images/20261208-165800/day-total-overseas.png",
           "label": "总流水 · 外服",
           "metric": "total",
-          "region": "overseas",
-          "download": "images/20261208-135917/day-total-overseas.png"
+          "region": "overseas"
         },
         {
           "key": "day-total-global",
-          "src": "images/20261208-135917/day-total-global.webp",
+          "src": "images/20261208-165800/day-total-global.png",
           "label": "总流水 · 全球",
           "metric": "total",
-          "region": "global",
-          "download": "images/20261208-135917/day-total-global.png"
+          "region": "global"
         },
         {
           "key": "day-overlaps",
-          "src": "images/20261208-135917/day-overlaps.webp",
-          "label": "期间其他活动",
-          "download": "images/20261208-135917/day-overlaps.png"
+          "src": "images/20261208-165800/day-overlaps.png",
+          "label": "期间其他活动"
         }
       ]
     },
@@ -119,61 +112,54 @@
         23,
         7
       ],
-      "updatedAt": "2026-12-08T13:59:59+08:00",
+      "updatedAt": "2026-12-08T16:57:12+08:00",
       "images": [
         {
           "key": "mixed-first-domestic",
-          "src": "images/20261208-140309/mixed-first-domestic.webp",
+          "src": "images/20261208-165800/mixed-first-domestic.png",
           "label": "首日流水 · 国服",
           "metric": "first",
-          "region": "domestic",
-          "download": "images/20261208-140309/mixed-first-domestic.png"
+          "region": "domestic"
         },
         {
           "key": "mixed-first-overseas",
-          "src": "images/20261208-140309/mixed-first-overseas.webp",
+          "src": "images/20261208-165800/mixed-first-overseas.png",
           "label": "首日流水 · 外服",
           "metric": "first",
-          "region": "overseas",
-          "download": "images/20261208-140309/mixed-first-overseas.png"
+          "region": "overseas"
         },
         {
           "key": "mixed-first-global",
-          "src": "images/20261208-140309/mixed-first-global.webp",
+          "src": "images/20261208-165800/mixed-first-global.png",
           "label": "首日流水 · 全球",
           "metric": "first",
-          "region": "global",
-          "download": "images/20261208-140309/mixed-first-global.png"
+          "region": "global"
         },
         {
           "key": "mixed-total-domestic",
-          "src": "images/20261208-140309/mixed-total-domestic.webp",
+          "src": "images/20261208-165800/mixed-total-domestic.png",
           "label": "总流水 · 国服",
           "metric": "total",
-          "region": "domestic",
-          "download": "images/20261208-140309/mixed-total-domestic.png"
+          "region": "domestic"
         },
         {
           "key": "mixed-total-overseas",
-          "src": "images/20261208-140309/mixed-total-overseas.webp",
+          "src": "images/20261208-165800/mixed-total-overseas.png",
           "label": "总流水 · 外服",
           "metric": "total",
-          "region": "overseas",
-          "download": "images/20261208-140309/mixed-total-overseas.png"
+          "region": "overseas"
         },
         {
           "key": "mixed-total-global",
-          "src": "images/20261208-140309/mixed-total-global.webp",
+          "src": "images/20261208-165800/mixed-total-global.png",
           "label": "总流水 · 全球",
           "metric": "total",
-          "region": "global",
-          "download": "images/20261208-140309/mixed-total-global.png"
+          "region": "global"
         },
         {
           "key": "mixed-overlaps",
-          "src": "images/20261208-140309/mixed-overlaps.webp",
-          "label": "期间其他活动",
-          "download": "images/20261208-140309/mixed-overlaps.png"
+          "src": "images/20261208-165800/mixed-overlaps.png",
+          "label": "期间其他活动"
         }
       ]
     },
@@ -198,61 +184,54 @@
         75,
         12
       ],
-      "updatedAt": "2026-12-08T14:00:23+08:00",
+      "updatedAt": "2026-12-08T16:58:00+08:00",
       "images": [
         {
           "key": "birthday-first-domestic",
-          "src": "images/20261208-140309/birthday-first-domestic.webp",
+          "src": "images/20261208-165800/birthday-first-domestic.png",
           "label": "首日流水 · 国服",
           "metric": "first",
-          "region": "domestic",
-          "download": "images/20261208-140309/birthday-first-domestic.png"
+          "region": "domestic"
         },
         {
           "key": "birthday-first-overseas",
-          "src": "images/20261208-140309/birthday-first-overseas.webp",
+          "src": "images/20261208-165800/birthday-first-overseas.png",
           "label": "首日流水 · 外服",
           "metric": "first",
-          "region": "overseas",
-          "download": "images/20261208-140309/birthday-first-overseas.png"
+          "region": "overseas"
         },
         {
           "key": "birthday-first-global",
-          "src": "images/20261208-140309/birthday-first-global.webp",
+          "src": "images/20261208-165800/birthday-first-global.png",
           "label": "首日流水 · 全球",
           "metric": "first",
-          "region": "global",
-          "download": "images/20261208-140309/birthday-first-global.png"
+          "region": "global"
         },
         {
           "key": "birthday-total-domestic",
-          "src": "images/20261208-140309/birthday-total-domestic.webp",
+          "src": "images/20261208-165800/birthday-total-domestic.png",
           "label": "总流水 · 国服",
           "metric": "total",
-          "region": "domestic",
-          "download": "images/20261208-140309/birthday-total-domestic.png"
+          "region": "domestic"
         },
         {
           "key": "birthday-total-overseas",
-          "src": "images/20261208-140309/birthday-total-overseas.webp",
+          "src": "images/20261208-165800/birthday-total-overseas.png",
           "label": "总流水 · 外服",
           "metric": "total",
-          "region": "overseas",
-          "download": "images/20261208-140309/birthday-total-overseas.png"
+          "region": "overseas"
         },
         {
           "key": "birthday-total-global",
-          "src": "images/20261208-140309/birthday-total-global.webp",
+          "src": "images/20261208-165800/birthday-total-global.png",
           "label": "总流水 · 全球",
           "metric": "total",
-          "region": "global",
-          "download": "images/20261208-140309/birthday-total-global.png"
+          "region": "global"
         },
         {
           "key": "birthday-overlaps",
-          "src": "images/20261208-140309/birthday-overlaps.webp",
-          "label": "期间其他活动",
-          "download": "images/20261208-140309/birthday-overlaps.png"
+          "src": "images/20261208-165800/birthday-overlaps.png",
+          "label": "期间其他活动"
         }
       ]
     },
