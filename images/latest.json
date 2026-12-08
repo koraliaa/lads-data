@@ -267,55 +267,7 @@
         143
       ],
       "updatedAt": "2026-12-08T01:26:23+08:00",
-      "images": [
-        {
-          "key": "type-2-first-domestic",
-          "src": "images/20261208-012623/type-2-first-domestic.png",
-          "label": "首日流水 · 国服",
-          "metric": "first",
-          "region": "domestic"
-        },
-        {
-          "key": "type-2-first-overseas",
-          "src": "images/20261208-012623/type-2-first-overseas.png",
-          "label": "首日流水 · 外服",
-          "metric": "first",
-          "region": "overseas"
-        },
-        {
-          "key": "type-2-first-global",
-          "src": "images/20261208-012623/type-2-first-global.png",
-          "label": "首日流水 · 全球",
-          "metric": "first",
-          "region": "global"
-        },
-        {
-          "key": "type-2-total-domestic",
-          "src": "images/20261208-012623/type-2-total-domestic.png",
-          "label": "总流水 · 国服",
-          "metric": "total",
-          "region": "domestic"
-        },
-        {
-          "key": "type-2-total-overseas",
-          "src": "images/20261208-012623/type-2-total-overseas.png",
-          "label": "总流水 · 外服",
-          "metric": "total",
-          "region": "overseas"
-        },
-        {
-          "key": "type-2-total-global",
-          "src": "images/20261208-012623/type-2-total-global.png",
-          "label": "总流水 · 全球",
-          "metric": "total",
-          "region": "global"
-        },
-        {
-          "key": "type-2-overlaps",
-          "src": "images/20261208-012623/type-2-overlaps.png",
-          "label": "期间其他活动"
-        }
-      ]
+      "images": []
     }
   ],
   "modules": [
@@ -335,53 +287,53 @@
           "kind": "gacha-revenue",
           "types": [
             {
-              "key": "birthday",
-              "title": "生日卡",
-              "order": 0
-            },
-            {
-              "key": "monthly",
-              "title": "月卡",
-              "order": 1
-            },
-            {
-              "key": "day-rerun",
-              "title": "日卡复刻",
-              "order": 2
-            },
-            {
-              "key": "type-2",
-              "title": "2025月卡",
-              "order": 3
-            },
-            {
-              "key": "companion-monthly",
-              "title": "伴生月卡",
-              "order": 4
-            },
-            {
               "key": "mixed",
               "title": "混池",
-              "order": 5
-            },
-            {
-              "key": "type-1",
-              "title": "2026月卡",
-              "order": 6
-            },
-            {
-              "key": "monthly-rerun",
-              "title": "月卡复刻",
-              "order": 7
+              "order": 0
             },
             {
               "key": "day",
               "title": "日卡",
-              "order": 8
+              "order": 1
+            },
+            {
+              "key": "birthday",
+              "title": "生日卡",
+              "order": 2
+            },
+            {
+              "key": "monthly",
+              "title": "月卡",
+              "order": 3
             },
             {
               "key": "mixed-rerun",
               "title": "混池复刻",
+              "order": 4
+            },
+            {
+              "key": "day-rerun",
+              "title": "日卡复刻",
+              "order": 5
+            },
+            {
+              "key": "monthly-rerun",
+              "title": "月卡复刻",
+              "order": 6
+            },
+            {
+              "key": "type-1",
+              "title": "2026月卡",
+              "order": 7
+            },
+            {
+              "key": "type-2",
+              "title": "2025月卡",
+              "order": 8
+            },
+            {
+              "key": "companion-monthly",
+              "title": "伴生月卡",
               "order": 9
             }
           ]
@@ -448,6 +400,12 @@
       "key": "today-rank",
       "title": "今日排名",
       "kind": "today-rank"
+    },
+    {
+      "key": "revenue",
+      "title": "流水月度分析",
+      "kind": "revenue-monthly",
+      "meta": "月度走势与明细"
     }
   ],
   "watermarkText": "豆瓣小组@极光日记",
