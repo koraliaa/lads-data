@@ -1,0 +1,128 @@
+{
+  "modules": [
+    {
+      "key": "new-gacha",
+      "title": "新池跟踪",
+      "kind": "new-gacha"
+    },
+    {
+      "key": "gacha-compare",
+      "title": "卡池对比",
+      "kind": "gacha-compare",
+      "entries": [
+        {
+          "key": "first-total",
+          "title": "首日 / 总流水对比",
+          "kind": "gacha-revenue",
+          "types": [
+            {
+              "key": "mixed",
+              "title": "混池",
+              "order": 0
+            },
+            {
+              "key": "day",
+              "title": "日卡",
+              "order": 1
+            },
+            {
+              "key": "birthday",
+              "title": "生日卡",
+              "order": 2
+            },
+            {
+              "key": "monthly",
+              "title": "月卡",
+              "order": 3
+            },
+            {
+              "key": "mixed-rerun",
+              "title": "混池复刻",
+              "order": 4
+            },
+            {
+              "key": "day-rerun",
+              "title": "日卡复刻",
+              "order": 5
+            },
+            {
+              "key": "monthly-rerun",
+              "title": "月卡复刻",
+              "order": 6
+            },
+            {
+              "key": "type-1",
+              "title": "2026月卡",
+              "order": 7
+            },
+            {
+              "key": "type-2",
+              "title": "2025月卡",
+              "order": 8
+            },
+            {
+              "key": "companion-monthly",
+              "title": "伴生月卡",
+              "order": 9
+            }
+          ]
+        },
+        {
+          "key": "daily",
+          "title": "逐日对比",
+          "kind": "gacha-daily",
+          "subtitle": "排名、流水",
+          "presets": [
+            {
+              "key": "preset-1",
+              "title": "🐷近2次日卡",
+              "order": 0,
+              "eventIds": [
+                415,
+                185
+              ]
+            },
+            {
+              "key": "preset-2",
+              "title": "🐟近2次日卡",
+              "order": 1,
+              "eventIds": [
+                313,
+                173
+              ]
+            },
+            {
+              "key": "preset-3",
+              "title": "近2次日卡",
+              "order": 2,
+              "eventIds": [
+                415,
+                313
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "today-rank",
+      "title": "今日排名",
+      "kind": "today-rank"
+    },
+    {
+      "key": "revenue",
+      "title": "流水月度分析",
+      "kind": "revenue-monthly",
+      "meta": "月度走势与明细"
+    }
+  ],
+  "data": {
+    "events": "data/20261207-222808/lysk-events.bin",
+    "revenue": "data/20261207-222808/lysk-revenue.bin",
+    "updatedAt": "2026-12-08T11:54:25+08:00",
+    "version": 1,
+    "ranks": "data/20261208-115425/lysk-ranks.bin",
+    "monthly": "data/20261208-081527/lysk-monthly.bin"
+  },
+  "watermarkText": "豆瓣小组@极光日记"
+}
