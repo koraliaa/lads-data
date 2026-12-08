@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T00:18:08+08:00",
+  "updatedAt": "2026-12-09T02:10:51+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -66,6 +66,35 @@
       "poolEventIds": [
         415
       ]
+    },
+    {
+      "key": "gacha-revenue:mixed",
+      "name": "混池",
+      "kind": "gacha-revenue",
+      "typeKey": "mixed",
+      "schemeId": "scheme-1795782185237",
+      "schemeEventIds": [
+        409,
+        322,
+        296,
+        276,
+        253,
+        237,
+        219,
+        192,
+        181,
+        154,
+        132,
+        116,
+        103,
+        86,
+        71,
+        54,
+        23,
+        7
+      ],
+      "updatedAt": "2026-12-09T02:10:51+08:00",
+      "images": []
     }
   ]
 }
