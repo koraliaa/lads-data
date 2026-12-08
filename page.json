@@ -64,6 +64,16 @@
               "key": "companion-monthly",
               "title": "伴生月卡",
               "order": 9
+            },
+            {
+              "key": "type-3",
+              "title": "2.0日卡",
+              "order": 10
+            },
+            {
+              "key": "type-4",
+              "title": "26混池",
+              "order": 11
             }
           ]
         },
