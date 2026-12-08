@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T09:39:08+08:00",
+  "updatedAt": "2026-12-08T09:56:29+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -229,36 +229,41 @@
       "images": [
         {
           "key": "rank",
-          "src": "images/20261208-093908/rank.png",
+          "src": "images/20261208-095629/rank.png",
           "label": "今日排名"
         },
         {
           "key": "day-cn",
-          "src": "images/20261207-235832/day-cn.png",
+          "src": "images/20261208-095629/day-cn.png",
           "label": "逐日对比 · 国服"
         },
         {
           "key": "day-us",
-          "src": "images/20261207-235832/day-us.png",
+          "src": "images/20261208-095629/day-us.png",
           "label": "美服"
         },
         {
           "key": "day-jp",
-          "src": "images/20261207-235832/day-jp.png",
+          "src": "images/20261208-095629/day-jp.png",
           "label": "日服"
         },
         {
           "key": "day-tw",
-          "src": "images/20261207-235832/day-tw.png",
+          "src": "images/20261208-095629/day-tw.png",
           "label": "台服"
         },
         {
           "key": "day-global",
-          "src": "images/20261207-235832/day-global.png",
+          "src": "images/20261208-095629/day-global.png",
           "label": "逐日对比 · 流水"
+        },
+        {
+          "key": "day-kr",
+          "src": "images/20261208-095629/day-kr.png",
+          "label": "韩服"
         }
       ],
-      "updatedAt": "2026-12-08T09:39:05+08:00",
+      "updatedAt": "2026-12-08T09:56:29+08:00",
       "schemeId": "scheme-1796574316124",
       "schemeName": "近2次日卡",
       "schemeEventIds": [
