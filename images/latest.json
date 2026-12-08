@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T08:15:27+08:00",
+  "updatedAt": "2026-12-08T09:39:08+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -9,7 +9,7 @@
       "images": [
         {
           "key": "today-rank",
-          "src": "images/20261208-064008/today-rank.png",
+          "src": "images/20261208-093908/today-rank.png",
           "label": "单日排名"
         }
       ]
@@ -197,7 +197,7 @@
       "images": [
         {
           "key": "rank",
-          "src": "images/20261208-064008/rank.png",
+          "src": "images/20261208-093908/rank.png",
           "label": "今日排名"
         },
         {
@@ -226,7 +226,7 @@
           "label": "逐日对比 · 流水"
         }
       ],
-      "updatedAt": "2026-12-08T06:40:06+08:00",
+      "updatedAt": "2026-12-08T09:39:05+08:00",
       "schemeId": "scheme-1796574316124",
       "schemeName": "1203日卡",
       "schemeEventIds": [
@@ -342,6 +342,7 @@
           "key": "daily",
           "title": "逐日对比",
           "kind": "gacha-daily",
+          "subtitle": "排名、流水",
           "types": [
             {
               "key": "mixed",
@@ -392,7 +393,8 @@
               "typeId": 1,
               "rerun": 1
             }
-          ]
+          ],
+          "presets": []
         }
       ]
     },
