@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T14:03:09+08:00",
+  "updatedAt": "2026-12-08T15:21:08+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -9,7 +9,7 @@
       "images": [
         {
           "key": "today-rank",
-          "src": "images/20261208-121609/today-rank.png",
+          "src": "images/20261208-152108/today-rank.png",
           "label": "单日排名"
         }
       ]
@@ -709,7 +709,7 @@
       "images": [
         {
           "key": "rank",
-          "src": "images/20261208-121609/rank.png",
+          "src": "images/20261208-152108/rank.png",
           "label": "今日排名"
         },
         {
@@ -743,7 +743,7 @@
           "label": "韩服"
         }
       ],
-      "updatedAt": "2026-12-08T12:16:06+08:00",
+      "updatedAt": "2026-12-08T15:21:06+08:00",
       "schemeId": "scheme-1796574316124",
       "schemeName": "近2次日卡",
       "schemeEventIds": [
