@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T17:39:12+08:00",
+  "updatedAt": "2026-12-08T17:41:08+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -1370,6 +1370,266 @@
           "label": "总流水 · 全球",
           "metric": "total",
           "region": "global"
+        }
+      ]
+    },
+    {
+      "key": "gacha-revenue:type-12",
+      "name": "24月卡",
+      "kind": "gacha-revenue",
+      "typeKey": "type-12",
+      "schemeId": "scheme-1796721930618",
+      "schemeEventIds": [
+        3,
+        6,
+        9,
+        33,
+        36,
+        45,
+        82,
+        93,
+        96,
+        114
+      ],
+      "updatedAt": "2026-12-08T17:39:59+08:00",
+      "images": [
+        {
+          "key": "type-12-first-domestic",
+          "src": "images/20261208-174108/type-12-first-domestic.png",
+          "label": "首日流水 · 国服",
+          "metric": "first",
+          "region": "domestic"
+        },
+        {
+          "key": "type-12-first-overseas",
+          "src": "images/20261208-174108/type-12-first-overseas.png",
+          "label": "首日流水 · 外服",
+          "metric": "first",
+          "region": "overseas"
+        },
+        {
+          "key": "type-12-first-global",
+          "src": "images/20261208-174108/type-12-first-global.png",
+          "label": "首日流水 · 全球",
+          "metric": "first",
+          "region": "global"
+        },
+        {
+          "key": "type-12-total-domestic",
+          "src": "images/20261208-174108/type-12-total-domestic.png",
+          "label": "总流水 · 国服",
+          "metric": "total",
+          "region": "domestic"
+        },
+        {
+          "key": "type-12-total-overseas",
+          "src": "images/20261208-174108/type-12-total-overseas.png",
+          "label": "总流水 · 外服",
+          "metric": "total",
+          "region": "overseas"
+        },
+        {
+          "key": "type-12-total-global",
+          "src": "images/20261208-174108/type-12-total-global.png",
+          "label": "总流水 · 全球",
+          "metric": "total",
+          "region": "global"
+        },
+        {
+          "key": "type-12-overlaps",
+          "src": "images/20261208-174108/type-12-overlaps.png",
+          "label": "期间其他活动"
+        }
+      ]
+    },
+    {
+      "key": "gacha-revenue:type-13",
+      "name": "沈星回日卡",
+      "kind": "gacha-revenue",
+      "typeKey": "type-13",
+      "schemeId": "scheme-1796722155413",
+      "schemeEventIds": [
+        415,
+        185,
+        42
+      ],
+      "updatedAt": "2026-12-08T17:40:22+08:00",
+      "images": [
+        {
+          "key": "type-13-first-domestic",
+          "src": "images/20261208-174108/type-13-first-domestic.png",
+          "label": "首日流水 · 国服",
+          "metric": "first",
+          "region": "domestic"
+        },
+        {
+          "key": "type-13-first-overseas",
+          "src": "images/20261208-174108/type-13-first-overseas.png",
+          "label": "首日流水 · 外服",
+          "metric": "first",
+          "region": "overseas"
+        },
+        {
+          "key": "type-13-first-global",
+          "src": "images/20261208-174108/type-13-first-global.png",
+          "label": "首日流水 · 全球",
+          "metric": "first",
+          "region": "global"
+        },
+        {
+          "key": "type-13-total-domestic",
+          "src": "images/20261208-174108/type-13-total-domestic.png",
+          "label": "总流水 · 国服",
+          "metric": "total",
+          "region": "domestic"
+        },
+        {
+          "key": "type-13-total-overseas",
+          "src": "images/20261208-174108/type-13-total-overseas.png",
+          "label": "总流水 · 外服",
+          "metric": "total",
+          "region": "overseas"
+        },
+        {
+          "key": "type-13-total-global",
+          "src": "images/20261208-174108/type-13-total-global.png",
+          "label": "总流水 · 全球",
+          "metric": "total",
+          "region": "global"
+        },
+        {
+          "key": "type-13-overlaps",
+          "src": "images/20261208-174108/type-13-overlaps.png",
+          "label": "期间其他活动"
+        }
+      ]
+    },
+    {
+      "key": "gacha-revenue:type-14",
+      "name": "祁煜日卡",
+      "kind": "gacha-revenue",
+      "typeKey": "type-14",
+      "schemeId": "scheme-1796722170361",
+      "schemeEventIds": [
+        313,
+        173,
+        32
+      ],
+      "updatedAt": "2026-12-08T17:40:45+08:00",
+      "images": [
+        {
+          "key": "type-14-first-domestic",
+          "src": "images/20261208-174108/type-14-first-domestic.png",
+          "label": "首日流水 · 国服",
+          "metric": "first",
+          "region": "domestic"
+        },
+        {
+          "key": "type-14-first-overseas",
+          "src": "images/20261208-174108/type-14-first-overseas.png",
+          "label": "首日流水 · 外服",
+          "metric": "first",
+          "region": "overseas"
+        },
+        {
+          "key": "type-14-first-global",
+          "src": "images/20261208-174108/type-14-first-global.png",
+          "label": "首日流水 · 全球",
+          "metric": "first",
+          "region": "global"
+        },
+        {
+          "key": "type-14-total-domestic",
+          "src": "images/20261208-174108/type-14-total-domestic.png",
+          "label": "总流水 · 国服",
+          "metric": "total",
+          "region": "domestic"
+        },
+        {
+          "key": "type-14-total-overseas",
+          "src": "images/20261208-174108/type-14-total-overseas.png",
+          "label": "总流水 · 外服",
+          "metric": "total",
+          "region": "overseas"
+        },
+        {
+          "key": "type-14-total-global",
+          "src": "images/20261208-174108/type-14-total-global.png",
+          "label": "总流水 · 全球",
+          "metric": "total",
+          "region": "global"
+        },
+        {
+          "key": "type-14-overlaps",
+          "src": "images/20261208-174108/type-14-overlaps.png",
+          "label": "期间其他活动"
+        }
+      ]
+    },
+    {
+      "key": "gacha-revenue:type-15",
+      "name": "沈星回生日&月卡",
+      "kind": "gacha-revenue",
+      "typeKey": "type-15",
+      "schemeId": "scheme-1796722211058",
+      "schemeEventIds": [
+        342,
+        265,
+        211,
+        166,
+        114,
+        92,
+        33,
+        3
+      ],
+      "updatedAt": "2026-12-08T17:41:08+08:00",
+      "images": [
+        {
+          "key": "type-15-first-domestic",
+          "src": "images/20261208-174108/type-15-first-domestic.png",
+          "label": "首日流水 · 国服",
+          "metric": "first",
+          "region": "domestic"
+        },
+        {
+          "key": "type-15-first-overseas",
+          "src": "images/20261208-174108/type-15-first-overseas.png",
+          "label": "首日流水 · 外服",
+          "metric": "first",
+          "region": "overseas"
+        },
+        {
+          "key": "type-15-first-global",
+          "src": "images/20261208-174108/type-15-first-global.png",
+          "label": "首日流水 · 全球",
+          "metric": "first",
+          "region": "global"
+        },
+        {
+          "key": "type-15-total-domestic",
+          "src": "images/20261208-174108/type-15-total-domestic.png",
+          "label": "总流水 · 国服",
+          "metric": "total",
+          "region": "domestic"
+        },
+        {
+          "key": "type-15-total-overseas",
+          "src": "images/20261208-174108/type-15-total-overseas.png",
+          "label": "总流水 · 外服",
+          "metric": "total",
+          "region": "overseas"
+        },
+        {
+          "key": "type-15-total-global",
+          "src": "images/20261208-174108/type-15-total-global.png",
+          "label": "总流水 · 全球",
+          "metric": "total",
+          "region": "global"
+        },
+        {
+          "key": "type-15-overlaps",
+          "src": "images/20261208-174108/type-15-overlaps.png",
+          "label": "期间其他活动"
         }
       ]
     }
