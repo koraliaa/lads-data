@@ -116,5 +116,136 @@
       "meta": "月度走势与明细"
     }
   ],
-  "watermarkText": "豆瓣小组@极光日记"
+  "watermarkText": "豆瓣小组@极光日记",
+  "home": {
+    "types": {
+      "1": {
+        "name": "月卡",
+        "color": "#A63D17"
+      },
+      "2": {
+        "name": "混池",
+        "color": "#6B1D1F"
+      },
+      "3": {
+        "name": "日卡",
+        "color": "#8A2B1D"
+      },
+      "4": {
+        "name": "生日卡",
+        "color": "#BE5513"
+      },
+      "5": {
+        "name": "选五",
+        "color": "#437F85"
+      },
+      "6": {
+        "name": "主线更新",
+        "color": "#0284C7"
+      },
+      "7": {
+        "name": "密约",
+        "color": "#5E3F8A"
+      },
+      "8": {
+        "name": "免五",
+        "color": "#356F77"
+      },
+      "9": {
+        "name": "十日与你",
+        "color": "#143C41"
+      },
+      "10": {
+        "name": "其他",
+        "color": "#54979C"
+      },
+      "11": {
+        "name": "星谕罗盘",
+        "color": "#DCA41A"
+      },
+      "12": {
+        "name": "甄选",
+        "color": "#d48ab3"
+      },
+      "13": {
+        "name": "礼包",
+        "color": "#B85798"
+      },
+      "14": {
+        "name": "版本更新",
+        "color": "#0369A1"
+      },
+      "15": {
+        "name": "周年庆",
+        "color": "#00477D"
+      },
+      "16": {
+        "name": "限时累充",
+        "color": "#51A494"
+      },
+      "17": {
+        "name": "首充双倍重置",
+        "color": "#3C8B79"
+      },
+      "18": {
+        "name": "分线更新",
+        "color": "#0A79B5"
+      }
+    },
+    "roles": [
+      {
+        "id": 1,
+        "color": "#AB6FC9"
+      },
+      {
+        "id": 2,
+        "color": "#5C9EE0"
+      },
+      {
+        "id": 3,
+        "color": "#E06EC3"
+      },
+      {
+        "id": 4,
+        "color": "#BF2525"
+      },
+      {
+        "id": 5,
+        "color": "#EF8736"
+      },
+      {
+        "id": 6,
+        "color": "#E3BD34"
+      }
+    ],
+    "newPools": {
+      "new-gacha:scheme-1796574316124": [
+        {
+          "id": 415,
+          "name": "不朽者的眠歌",
+          "type": 3,
+          "start": "2026-12-03",
+          "end": "2026-12-17",
+          "rerun": 0,
+          "permanent": 0,
+          "roles": [
+            1
+          ],
+          "round": "3-2",
+          "price": null,
+          "priceUnit": null,
+          "subType": "",
+          "tag": {
+            "kind": "emoji",
+            "text": "日3.0",
+            "color": "#AB6FC9",
+            "roles": [
+              1
+            ],
+            "cake": false
+          }
+        }
+      ]
+    }
+  }
 }
