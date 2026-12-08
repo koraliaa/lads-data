@@ -192,8 +192,40 @@
       "images": []
     },
     {
+      "key": "gacha-revenue:type-1",
+      "name": "2026月卡",
+      "kind": "gacha-revenue",
+      "typeKey": "type-1",
+      "schemeId": "scheme-1796662117368",
+      "schemeEventIds": [
+        402,
+        312,
+        285,
+        265,
+        244
+      ],
+      "updatedAt": "2026-12-08T00:49:47+08:00",
+      "images": []
+    },
+    {
+      "key": "gacha-revenue:type-2",
+      "name": "2025月卡",
+      "kind": "gacha-revenue",
+      "typeKey": "type-2",
+      "schemeId": "scheme-1796664015258",
+      "schemeEventIds": [
+        233,
+        223,
+        201,
+        166,
+        143
+      ],
+      "updatedAt": "2026-12-08T01:26:23+08:00",
+      "images": []
+    },
+    {
       "key": "new-gacha:scheme-1796574316124",
-      "name": "1203日卡",
+      "name": "近2次日卡",
       "images": [
         {
           "key": "rank",
@@ -228,7 +260,7 @@
       ],
       "updatedAt": "2026-12-08T09:39:05+08:00",
       "schemeId": "scheme-1796574316124",
-      "schemeName": "1203日卡",
+      "schemeName": "近2次日卡",
       "schemeEventIds": [
         415,
         313
@@ -236,38 +268,6 @@
       "poolEventIds": [
         415
       ]
-    },
-    {
-      "key": "gacha-revenue:type-1",
-      "name": "2026月卡",
-      "kind": "gacha-revenue",
-      "typeKey": "type-1",
-      "schemeId": "scheme-1796662117368",
-      "schemeEventIds": [
-        402,
-        312,
-        285,
-        265,
-        244
-      ],
-      "updatedAt": "2026-12-08T00:49:47+08:00",
-      "images": []
-    },
-    {
-      "key": "gacha-revenue:type-2",
-      "name": "2025月卡",
-      "kind": "gacha-revenue",
-      "typeKey": "type-2",
-      "schemeId": "scheme-1796664015258",
-      "schemeEventIds": [
-        233,
-        223,
-        201,
-        166,
-        143
-      ],
-      "updatedAt": "2026-12-08T01:26:23+08:00",
-      "images": []
     }
   ],
   "modules": [
