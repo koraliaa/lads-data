@@ -22,12 +22,12 @@
             },
             {
               "key": "day",
-              "title": "日卡",
+              "title": "☀️日卡",
               "order": 1
             },
             {
               "key": "birthday",
-              "title": "生日卡",
+              "title": "🎂生日卡",
               "order": 2
             },
             {
@@ -47,7 +47,7 @@
             },
             {
               "key": "day-rerun",
-              "title": "日卡复刻",
+              "title": "☀️日卡复刻",
               "order": 6
             },
             {
@@ -72,32 +72,32 @@
             },
             {
               "key": "type-7",
-              "title": "3.0日卡",
+              "title": "☀️3.0日卡",
               "order": 11
             },
             {
               "key": "type-3",
-              "title": "2.0日卡",
+              "title": "☀️2.0日卡",
               "order": 12
             },
             {
               "key": "type-8",
-              "title": "1.0日卡",
+              "title": "☀️1.0日卡",
               "order": 13
             },
             {
               "key": "type-9",
-              "title": "26生日",
+              "title": "🎂26生日",
               "order": 14
             },
             {
               "key": "type-10",
-              "title": "25生日",
+              "title": "🎂25生日",
               "order": 15
             },
             {
               "key": "type-11",
-              "title": "24生日",
+              "title": "🎂24生日",
               "order": 16
             },
             {
@@ -142,27 +142,27 @@
             },
             {
               "key": "type-13",
-              "title": "沈星回日卡",
+              "title": "☀️沈星回日卡",
               "order": 25
             },
             {
               "key": "type-20",
-              "title": "黎深日卡",
+              "title": "☀️黎深日卡",
               "order": 26
             },
             {
               "key": "type-14",
-              "title": "祁煜日卡",
+              "title": "☀️祁煜日卡",
               "order": 27
             },
             {
               "key": "type-21",
-              "title": "秦彻日卡",
+              "title": "☀️秦彻日卡",
               "order": 28
             },
             {
               "key": "type-22",
-              "title": "夏以昼日卡",
+              "title": "☀️夏以昼日卡",
               "order": 29
             }
           ]

@@ -17,7 +17,7 @@
     },
     {
       "key": "gacha-revenue:day",
-      "name": "日卡",
+      "name": "☀️日卡",
       "kind": "gacha-revenue",
       "typeKey": "day",
       "schemeId": "scheme-1796219805683",
@@ -165,7 +165,7 @@
     },
     {
       "key": "gacha-revenue:birthday",
-      "name": "生日卡",
+      "name": "🎂生日卡",
       "kind": "gacha-revenue",
       "typeKey": "birthday",
       "schemeId": "scheme-1796609282776",
@@ -237,7 +237,7 @@
     },
     {
       "key": "gacha-revenue:day-rerun",
-      "name": "日卡复刻",
+      "name": "☀️日卡复刻",
       "kind": "gacha-revenue",
       "typeKey": "day-rerun",
       "schemeId": "scheme-1796609267843",
@@ -995,7 +995,7 @@
     },
     {
       "key": "gacha-revenue:type-7",
-      "name": "3.0日卡",
+      "name": "☀️3.0日卡",
       "kind": "gacha-revenue",
       "typeKey": "type-7",
       "schemeId": "scheme-1796721762455",
@@ -1056,7 +1056,7 @@
     },
     {
       "key": "gacha-revenue:type-3",
-      "name": "2.0日卡",
+      "name": "☀️2.0日卡",
       "kind": "gacha-revenue",
       "typeKey": "type-3",
       "schemeId": "scheme-1796721020290",
@@ -1120,7 +1120,7 @@
     },
     {
       "key": "gacha-revenue:type-8",
-      "name": "1.0日卡",
+      "name": "☀️1.0日卡",
       "kind": "gacha-revenue",
       "typeKey": "type-8",
       "schemeId": "scheme-1796721749541",
@@ -1184,7 +1184,7 @@
     },
     {
       "key": "gacha-revenue:type-9",
-      "name": "26生日",
+      "name": "🎂26生日",
       "kind": "gacha-revenue",
       "typeKey": "type-9",
       "schemeId": "scheme-1796722008576",
@@ -1248,7 +1248,7 @@
     },
     {
       "key": "gacha-revenue:type-10",
-      "name": "25生日",
+      "name": "🎂25生日",
       "kind": "gacha-revenue",
       "typeKey": "type-10",
       "schemeId": "scheme-1796722020963",
@@ -1312,7 +1312,7 @@
     },
     {
       "key": "gacha-revenue:type-11",
-      "name": "24生日",
+      "name": "🎂24生日",
       "kind": "gacha-revenue",
       "typeKey": "type-11",
       "schemeId": "scheme-1796722033528",
@@ -1438,7 +1438,7 @@
     },
     {
       "key": "gacha-revenue:type-13",
-      "name": "沈星回日卡",
+      "name": "☀️沈星回日卡",
       "kind": "gacha-revenue",
       "typeKey": "type-13",
       "schemeId": "scheme-1796722155413",
@@ -1500,7 +1500,7 @@
     },
     {
       "key": "gacha-revenue:type-14",
-      "name": "祁煜日卡",
+      "name": "☀️祁煜日卡",
       "kind": "gacha-revenue",
       "typeKey": "type-14",
       "schemeId": "scheme-1796722170361",
@@ -1892,7 +1892,7 @@
     },
     {
       "key": "gacha-revenue:type-20",
-      "name": "黎深日卡",
+      "name": "☀️黎深日卡",
       "kind": "gacha-revenue",
       "typeKey": "type-20",
       "schemeId": "scheme-1796723208054",
@@ -1948,7 +1948,7 @@
     },
     {
       "key": "gacha-revenue:type-21",
-      "name": "秦彻日卡",
+      "name": "☀️秦彻日卡",
       "kind": "gacha-revenue",
       "typeKey": "type-21",
       "schemeId": "scheme-1796723216417",
@@ -2009,7 +2009,7 @@
     },
     {
       "key": "gacha-revenue:type-22",
-      "name": "夏以昼日卡",
+      "name": "☀️夏以昼日卡",
       "kind": "gacha-revenue",
       "typeKey": "type-22",
       "schemeId": "scheme-1796723227980",
