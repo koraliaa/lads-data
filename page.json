@@ -1,6 +1,11 @@
 {
   "modules": [
     {
+      "key": "today-rank",
+      "title": "今日排名",
+      "kind": "today-rank"
+    },
+    {
       "key": "new-gacha",
       "title": "新池跟踪",
       "kind": "new-gacha"
@@ -209,11 +214,6 @@
           "subtitle": "基准池 / 对比池逐日涨跌"
         }
       ]
-    },
-    {
-      "key": "today-rank",
-      "title": "今日排名",
-      "kind": "today-rank"
     },
     {
       "key": "event-period",
