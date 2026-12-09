@@ -3,17 +3,20 @@
     {
       "key": "today-rank",
       "title": "今日排名",
-      "kind": "today-rank"
+      "kind": "today-rank",
+      "group": "新池与排名"
     },
     {
       "key": "new-gacha",
       "title": "新池跟踪",
-      "kind": "new-gacha"
+      "kind": "new-gacha",
+      "group": "新池与排名"
     },
     {
       "key": "gacha-compare",
       "title": "卡池对比",
       "kind": "gacha-compare",
+      "group": "卡池对比",
       "entries": [
         {
           "key": "first-total",
@@ -211,7 +214,7 @@
           "key": "decay",
           "title": "走势对比",
           "kind": "decay",
-          "subtitle": "基准池 / 对比池逐日涨跌",
+          "subtitle": "参照池 / 对比池逐日涨跌",
           "presets": []
         }
       ]
@@ -220,12 +223,14 @@
       "key": "event-period",
       "title": "卡池详情",
       "kind": "event-period",
+      "group": "数据总览",
       "meta": "卡池宣传期 / 卡池期间逐日流水与榜单排名"
     },
     {
       "key": "revenue",
       "title": "月度流水总览",
       "kind": "revenue-monthly",
+      "group": "数据总览",
       "meta": "月度走势与明细"
     }
   ],
