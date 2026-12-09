@@ -636,6 +636,22 @@
       "poolEventIds": [
         415
       ]
+    },
+    {
+      "key": "new-gacha:scheme-1796780534305",
+      "name": "近3次月卡复刻",
+      "images": [],
+      "updatedAt": "2026-12-10T05:00:10+08:00",
+      "schemeId": "scheme-1796780534305",
+      "schemeName": "近3次月卡复刻",
+      "schemeEventIds": [
+        475,
+        470,
+        473
+      ],
+      "poolEventIds": [
+        475
+      ]
     }
   ]
 }

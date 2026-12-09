@@ -419,6 +419,34 @@
             "cake": false
           }
         }
+      ],
+      "new-gacha:scheme-1796780534305": [
+        {
+          "id": 475,
+          "name": "脉脉倾音",
+          "type": 1,
+          "start": "2026-12-10",
+          "end": "2026-12-17",
+          "publicityDate": "2026-12-08",
+          "rerun": 1,
+          "permanent": 0,
+          "roles": [
+            2
+          ],
+          "round": "",
+          "price": null,
+          "priceUnit": null,
+          "subType": "",
+          "tag": {
+            "kind": "emoji",
+            "text": "月",
+            "color": "#5C9EE0",
+            "roles": [
+              2
+            ],
+            "cake": false
+          }
+        }
       ]
     }
   }
