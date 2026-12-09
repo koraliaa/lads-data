@@ -228,7 +228,35 @@
           "key": "decay",
           "title": "流水涨跌",
           "kind": "decay",
-          "presets": []
+          "presets": [
+            {
+              "key": "preset-1",
+              "title": "近两次日卡",
+              "order": 0,
+              "eventIds": [
+                313,
+                415
+              ]
+            },
+            {
+              "key": "preset-2",
+              "title": "近两次混池复刻",
+              "order": 1,
+              "eventIds": [
+                471,
+                472
+              ]
+            },
+            {
+              "key": "preset-3",
+              "title": "近两次混池",
+              "order": 2,
+              "eventIds": [
+                322,
+                409
+              ]
+            }
+          ]
         }
       ]
     },
