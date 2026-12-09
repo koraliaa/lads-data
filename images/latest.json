@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T21:37:25+08:00",
+  "updatedAt": "2026-12-09T22:13:38+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -595,6 +595,49 @@
         147
       ],
       "updatedAt": "2026-12-09T02:11:37+08:00",
+      "images": []
+    },
+    {
+      "key": "gacha-revenue:type-23",
+      "name": "🌙24月卡·第3轮",
+      "kind": "gacha-revenue",
+      "typeKey": "type-23",
+      "schemeId": "scheme-1796823306666",
+      "schemeEventIds": [
+        82,
+        93,
+        96,
+        114
+      ],
+      "updatedAt": "2026-12-09T22:13:38+08:00",
+      "images": []
+    },
+    {
+      "key": "gacha-revenue:type-24",
+      "name": "🌙24月卡·第2轮",
+      "kind": "gacha-revenue",
+      "typeKey": "type-24",
+      "schemeId": "scheme-1796823275154",
+      "schemeEventIds": [
+        33,
+        36,
+        45
+      ],
+      "updatedAt": "2026-12-09T22:13:38+08:00",
+      "images": []
+    },
+    {
+      "key": "gacha-revenue:type-25",
+      "name": "🌙24月卡·第1轮",
+      "kind": "gacha-revenue",
+      "typeKey": "type-25",
+      "schemeId": "scheme-1796823251551",
+      "schemeEventIds": [
+        3,
+        6,
+        9
+      ],
+      "updatedAt": "2026-12-09T22:13:38+08:00",
       "images": []
     }
   ]
