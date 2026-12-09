@@ -143,7 +143,7 @@
     },
     {
       "key": "gacha-revenue:monthly",
-      "name": "月卡",
+      "name": "🌙月卡",
       "kind": "gacha-revenue",
       "typeKey": "monthly",
       "schemeId": "scheme-1796609454046",
@@ -174,7 +174,7 @@
     },
     {
       "key": "gacha-revenue:companion-monthly",
-      "name": "伴生月卡",
+      "name": "🌙伴生月卡",
       "kind": "gacha-revenue",
       "typeKey": "companion-monthly",
       "schemeId": "scheme-1796721949311",
@@ -227,7 +227,7 @@
     },
     {
       "key": "gacha-revenue:monthly-rerun",
-      "name": "月卡复刻",
+      "name": "🌙月卡复刻",
       "kind": "gacha-revenue",
       "typeKey": "monthly-rerun",
       "schemeId": "scheme-1795793559481",
@@ -389,7 +389,7 @@
     },
     {
       "key": "gacha-revenue:type-1",
-      "name": "26月卡",
+      "name": "🌙26月卡",
       "kind": "gacha-revenue",
       "typeKey": "type-1",
       "schemeId": "scheme-1796662117368",
@@ -405,7 +405,7 @@
     },
     {
       "key": "gacha-revenue:type-2",
-      "name": "25月卡",
+      "name": "🌙25月卡",
       "kind": "gacha-revenue",
       "typeKey": "type-2",
       "schemeId": "scheme-1796664015258",
@@ -421,7 +421,7 @@
     },
     {
       "key": "gacha-revenue:type-12",
-      "name": "24月卡",
+      "name": "🌙24月卡",
       "kind": "gacha-revenue",
       "typeKey": "type-12",
       "schemeId": "scheme-1796721930618",
