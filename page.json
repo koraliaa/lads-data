@@ -114,28 +114,28 @@
               "order": 17
             },
             {
+              "key": "companion-monthly",
+              "title": "2.0&3.0伴生月",
+              "order": 18
+            },
+            {
               "key": "type-12",
               "title": "24月卡",
-              "order": 18
+              "order": 19
             },
             {
               "key": "type-23",
               "title": "24月卡·第3轮",
-              "order": 19
+              "order": 20
             },
             {
               "key": "type-24",
               "title": "24月卡·第2轮",
-              "order": 20
+              "order": 21
             },
             {
               "key": "type-25",
               "title": "24月卡·第1轮",
-              "order": 21
-            },
-            {
-              "key": "companion-monthly",
-              "title": "伴生月卡",
               "order": 22
             },
             {

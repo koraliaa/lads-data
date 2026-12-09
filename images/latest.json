@@ -174,7 +174,7 @@
     },
     {
       "key": "gacha-revenue:companion-monthly",
-      "name": "伴生月卡",
+      "name": "2.0&3.0伴生月",
       "kind": "gacha-revenue",
       "typeKey": "companion-monthly",
       "schemeId": "scheme-1796721949311",
