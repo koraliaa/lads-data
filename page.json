@@ -209,9 +209,10 @@
         },
         {
           "key": "decay",
-          "title": "卡池涨跌分析",
+          "title": "走势对比",
           "kind": "decay",
-          "subtitle": "基准池 / 对比池逐日涨跌"
+          "subtitle": "基准池 / 对比池逐日涨跌",
+          "presets": []
         }
       ]
     },
