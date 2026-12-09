@@ -30,17 +30,17 @@
             },
             {
               "key": "day",
-              "title": "☀️日卡",
+              "title": "日卡",
               "order": 1
             },
             {
               "key": "birthday",
-              "title": "🎂生日卡",
+              "title": "生日卡",
               "order": 2
             },
             {
               "key": "monthly",
-              "title": "🌙月卡",
+              "title": "月卡",
               "order": 3
             },
             {
@@ -50,12 +50,12 @@
             },
             {
               "key": "day-rerun",
-              "title": "☀️日卡复刻",
+              "title": "日卡复刻",
               "order": 5
             },
             {
               "key": "monthly-rerun",
-              "title": "🌙月卡复刻",
+              "title": "月卡复刻",
               "order": 6
             },
             {
@@ -75,67 +75,67 @@
             },
             {
               "key": "type-7",
-              "title": "☀️3.0日卡",
+              "title": "3.0日卡",
               "order": 10
             },
             {
               "key": "type-3",
-              "title": "☀️2.0日卡",
+              "title": "2.0日卡",
               "order": 11
             },
             {
               "key": "type-8",
-              "title": "☀️1.0日卡",
+              "title": "1.0日卡",
               "order": 12
             },
             {
               "key": "type-9",
-              "title": "🎂26生日",
+              "title": "26生日",
               "order": 13
             },
             {
               "key": "type-10",
-              "title": "🎂25生日",
+              "title": "25生日",
               "order": 14
             },
             {
               "key": "type-11",
-              "title": "🎂24生日",
+              "title": "24生日",
               "order": 15
             },
             {
               "key": "type-1",
-              "title": "🌙26月卡",
+              "title": "26月卡",
               "order": 16
             },
             {
               "key": "type-2",
-              "title": "🌙25月卡",
+              "title": "25月卡",
               "order": 17
             },
             {
               "key": "type-12",
-              "title": "🌙24月卡",
+              "title": "24月卡",
               "order": 18
             },
             {
               "key": "type-23",
-              "title": "🌙24月卡·第3轮",
+              "title": "24月卡·第3轮",
               "order": 19
             },
             {
               "key": "type-24",
-              "title": "🌙24月卡·第2轮",
+              "title": "24月卡·第2轮",
               "order": 20
             },
             {
               "key": "type-25",
-              "title": "🌙24月卡·第1轮",
+              "title": "24月卡·第1轮",
               "order": 21
             },
             {
               "key": "companion-monthly",
-              "title": "🌙伴生月卡",
+              "title": "伴生月卡",
               "order": 22
             },
             {
@@ -165,27 +165,27 @@
             },
             {
               "key": "type-13",
-              "title": "☀️沈星回日卡",
+              "title": "沈星回日卡",
               "order": 28
             },
             {
               "key": "type-20",
-              "title": "☀️黎深日卡",
+              "title": "黎深日卡",
               "order": 29
             },
             {
               "key": "type-14",
-              "title": "☀️祁煜日卡",
+              "title": "祁煜日卡",
               "order": 30
             },
             {
               "key": "type-21",
-              "title": "☀️秦彻日卡",
+              "title": "秦彻日卡",
               "order": 31
             },
             {
               "key": "type-22",
-              "title": "☀️夏以昼日卡",
+              "title": "夏以昼日卡",
               "order": 32
             }
           ]
