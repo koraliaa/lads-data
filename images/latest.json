@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11 03:20:13",
+  "updatedAt": "2026-12-11 06:20:13",
   "ongoing": true,
   "groups": [
     {
@@ -624,13 +624,13 @@
       "images": [
         {
           "key": "today-rank",
-          "src": "images/20261211-032013/today-rank.webp",
+          "src": "images/20261211-062013/today-rank.webp",
           "label": "单日排名",
           "width": 246,
-          "height": 190
+          "height": 224
         }
       ],
-      "updatedAt": "2026-12-11 03:20:13"
+      "updatedAt": "2026-12-11 06:20:13"
     },
     {
       "key": "new-gacha:scheme-1796574316124",
@@ -638,10 +638,10 @@
       "images": [
         {
           "key": "rank",
-          "src": "images/20261211-032013/rank.webp",
+          "src": "images/20261211-062013/rank.webp",
           "label": "今日排名",
           "width": 408,
-          "height": 525
+          "height": 559
         },
         {
           "key": "day-cn",
@@ -686,7 +686,7 @@
           "height": 853
         }
       ],
-      "updatedAt": "2026-12-11 03:20:11",
+      "updatedAt": "2026-12-11 06:20:10",
       "schemeId": "scheme-1796574316124",
       "schemeName": "近2次日卡",
       "schemeEventIds": [
@@ -703,7 +703,7 @@
       "images": [
         {
           "key": "rank",
-          "src": "images/20261211-032013/rank-2.webp",
+          "src": "images/20261211-062013/rank-2.webp",
           "label": "今日排名",
           "width": 574,
           "height": 562
@@ -751,7 +751,7 @@
           "height": 457
         }
       ],
-      "updatedAt": "2026-12-11 03:20:11",
+      "updatedAt": "2026-12-11 06:20:10",
       "schemeId": "scheme-1796780534305",
       "schemeName": "近3次月卡复刻",
       "schemeEventIds": [
