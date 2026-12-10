@@ -1,10 +1,10 @@
 {
-  "events": "data/20261209-221650/lysk-events.bin",
-  "revenue": "data/20261209-221650/lysk-revenue.bin",
-  "updatedAt": "2026-12-09T23:58:02+08:00",
+  "events": "data/20261210-104616/lysk-events.bin",
+  "revenue": "data/20261210-104616/lysk-revenue.bin",
+  "updatedAt": "2026-12-10T10:46:16+08:00",
   "version": 1,
-  "ranks": "data/20261209-235802/lysk-ranks.bin",
-  "monthly": "data/20261209-221650/lysk-monthly.bin",
+  "ranks": "data/20261210-104616/lysk-ranks.bin",
+  "monthly": "data/20261210-104616/lysk-monthly.bin",
   "revenueUpdatedAt": "2026-12-06 12:44:58",
-  "ranksUpdatedAt": "2026-12-10T09:27:14+08:00"
+  "ranksUpdatedAt": "2026-12-10T10:46:16+08:00"
 }
