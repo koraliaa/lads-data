@@ -284,7 +284,7 @@
     },
     {
       "key": "event-period",
-      "title": "卡池每日排名、流水",
+      "title": "卡池详情",
       "kind": "event-period",
       "group": "数据总览"
     }
