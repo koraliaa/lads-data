@@ -576,6 +576,49 @@
       "updatedAt": "2026-12-09T02:11:37+08:00"
     },
     {
+      "key": "gacha-revenue:type-26",
+      "name": "5人混",
+      "kind": "gacha-revenue",
+      "typeKey": "type-26",
+      "schemeId": "scheme-1796895669339",
+      "schemeEventIds": [
+        409,
+        322,
+        296,
+        276,
+        253,
+        237,
+        219,
+        192,
+        181,
+        154,
+        132
+      ],
+      "images": [],
+      "updatedAt": "2026-12-10T17:45:14+08:00"
+    },
+    {
+      "key": "gacha-revenue:type-27",
+      "name": "5人月卡",
+      "kind": "gacha-revenue",
+      "typeKey": "type-27",
+      "schemeId": "scheme-1796895716830",
+      "schemeEventIds": [
+        402,
+        312,
+        285,
+        265,
+        244,
+        223,
+        201,
+        233,
+        166,
+        143
+      ],
+      "images": [],
+      "updatedAt": "2026-12-10T17:45:14+08:00"
+    },
+    {
       "key": "today-rank",
       "name": "今日排名",
       "images": [

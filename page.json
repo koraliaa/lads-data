@@ -187,6 +187,16 @@
               "key": "type-22",
               "title": "夏以昼日卡",
               "order": 32
+            },
+            {
+              "key": "type-26",
+              "title": "5人混",
+              "order": 33
+            },
+            {
+              "key": "type-27",
+              "title": "5人月卡",
+              "order": 34
             }
           ]
         },
