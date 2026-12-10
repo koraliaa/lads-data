@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "updatedAt": "2026-12-10T21:30:20+08:00",
+  "date": "2026-12-11",
+  "updatedAt": "2026-12-11T00:04:43+08:00",
   "ongoing": true,
   "groups": [
     {
@@ -624,8 +624,10 @@
       "images": [
         {
           "key": "today-rank",
-          "src": "images/20261210-213020/today-rank.webp",
-          "label": "单日排名"
+          "src": "images/20261211-000443/today-rank.webp",
+          "label": "单日排名",
+          "width": 246,
+          "height": 190
         }
       ]
     },
@@ -635,8 +637,10 @@
       "images": [
         {
           "key": "rank",
-          "src": "images/20261210-213020/rank.webp",
-          "label": "今日排名"
+          "src": "images/20261211-000443/rank.webp",
+          "label": "今日排名",
+          "width": 408,
+          "height": 525
         },
         {
           "key": "day-cn",
@@ -669,7 +673,7 @@
           "label": "韩服"
         }
       ],
-      "updatedAt": "2026-12-10T21:30:14+08:00",
+      "updatedAt": "2026-12-11T00:04:40+08:00",
       "schemeId": "scheme-1796574316124",
       "schemeName": "近2次日卡",
       "schemeEventIds": [
@@ -686,8 +690,10 @@
       "images": [
         {
           "key": "rank",
-          "src": "images/20261210-213020/rank-2.webp",
-          "label": "今日排名"
+          "src": "images/20261211-000443/rank-2.webp",
+          "label": "今日排名",
+          "width": 574,
+          "height": 562
         },
         {
           "key": "day-cn",
@@ -695,7 +701,7 @@
           "label": "逐日对比 · 国服"
         }
       ],
-      "updatedAt": "2026-12-10T21:30:18+08:00",
+      "updatedAt": "2026-12-11T00:04:40+08:00",
       "schemeId": "scheme-1796780534305",
       "schemeName": "近3次月卡复刻",
       "schemeEventIds": [
