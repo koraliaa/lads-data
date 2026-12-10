@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11 00:33:57",
+  "updatedAt": "2026-12-11 00:34:15",
   "ongoing": true,
   "groups": [
     {
@@ -624,12 +624,13 @@
       "images": [
         {
           "key": "today-rank",
-          "src": "images/20261211-000443/today-rank.webp",
+          "src": "images/20261211-003415/today-rank.webp",
           "label": "单日排名",
           "width": 246,
-          "height": 190
+          "height": 174
         }
-      ]
+      ],
+      "updatedAt": "2026-12-11 00:34:15"
     },
     {
       "key": "new-gacha:scheme-1796574316124",
