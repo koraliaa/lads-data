@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T23:31:13+08:00",
+  "updatedAt": "2026-12-10T23:58:07+08:00",
   "modules": {
     "events": {
       "src": "data/20261210-233113/lysk-events.bin",
@@ -15,12 +15,12 @@
       "updatedAt": "2026-12-10T23:31:13+08:00"
     },
     "ranks": {
-      "src": "data/20261210-233113/lysk-ranks.bin",
-      "updatedAt": "2026-12-10T23:31:12+08:00"
+      "src": "data/20261210-235807/lysk-ranks.bin",
+      "updatedAt": "2026-12-10T23:58:06+08:00"
     },
     "best": {
-      "src": "data/20261210-233113/lysk-best-ranks.bin",
-      "updatedAt": "2026-12-10T23:31:13+08:00"
+      "src": "data/20261210-235807/lysk-best-ranks.bin",
+      "updatedAt": "2026-12-10T23:58:07+08:00"
     },
     "calendar": {
       "src": "data/20261210-233113/lysk-calendar.bin",
