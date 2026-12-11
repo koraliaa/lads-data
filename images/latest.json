@@ -687,12 +687,6 @@
         }
       ],
       "updatedAt": "2026-12-11 12:10:10",
-      "schemeId": "scheme-1796574316124",
-      "schemeName": "近2次日卡",
-      "schemeEventIds": [
-        415,
-        313
-      ],
       "poolEventIds": [
         415
       ]
@@ -752,13 +746,6 @@
         }
       ],
       "updatedAt": "2026-12-11 12:10:10",
-      "schemeId": "scheme-1796780534305",
-      "schemeName": "近3次月卡复刻",
-      "schemeEventIds": [
-        475,
-        470,
-        473
-      ],
       "poolEventIds": [
         475
       ]
