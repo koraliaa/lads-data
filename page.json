@@ -245,6 +245,16 @@
           ]
         },
         {
+          "key": "role",
+          "title": "角色表现",
+          "kind": "gacha-role"
+        },
+        {
+          "key": "leaderboard",
+          "title": "卡池流水榜",
+          "kind": "gacha-leaderboard"
+        },
+        {
           "key": "decay",
           "title": "流水涨跌",
           "kind": "decay",
@@ -290,6 +300,18 @@
       "key": "revenue",
       "title": "月度流水",
       "kind": "revenue-monthly",
+      "group": "数据总览"
+    },
+    {
+      "key": "revenue-calendar",
+      "title": "流水日历",
+      "kind": "revenue-calendar",
+      "group": "数据总览"
+    },
+    {
+      "key": "event-calendar",
+      "title": "活动日历",
+      "kind": "event-calendar",
       "group": "数据总览"
     },
     {
