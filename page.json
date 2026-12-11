@@ -40,7 +40,7 @@
         },
         {
           "key": "leaderboard",
-          "title": "卡池流水榜",
+          "title": "流水总榜",
           "kind": "gacha-leaderboard"
         }
       ]
