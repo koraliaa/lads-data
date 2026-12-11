@@ -343,7 +343,7 @@
     },
     {
       "key": "gacha-revenue:companion-monthly",
-      "name": "2.0&3.0伴生月",
+      "name": "2.0&3.0伴生月卡",
       "kind": "gacha-revenue",
       "typeKey": "companion-monthly",
       "schemeId": "scheme-1796721949311",
@@ -577,7 +577,7 @@
     },
     {
       "key": "gacha-revenue:type-26",
-      "name": "5人混",
+      "name": "5人混池",
       "kind": "gacha-revenue",
       "typeKey": "type-26",
       "schemeId": "scheme-1796895669339",
