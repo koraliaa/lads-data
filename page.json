@@ -25,7 +25,7 @@
         },
         {
           "key": "daily",
-          "title": "逐日排名、流水",
+          "title": "逐日数据",
           "kind": "gacha-daily"
         },
         {
