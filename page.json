@@ -303,6 +303,12 @@
       "group": "数据总览"
     },
     {
+      "key": "revenue-calendar",
+      "title": "流水日历",
+      "kind": "revenue-calendar",
+      "group": "数据总览"
+    },
+    {
       "key": "event-calendar",
       "title": "活动日历",
       "kind": "event-calendar",
