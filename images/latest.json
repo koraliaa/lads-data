@@ -1,19 +1,19 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11 18:21:13",
+  "updatedAt": "2026-12-11 21:12:49",
   "ongoing": true,
   "groups": [
     {
       "key": "today-rank",
       "name": "今日排名",
-      "updatedAt": "2026-12-11 18:21:13",
+      "updatedAt": "2026-12-11 21:12:49",
       "images": [
         {
           "key": "today-rank",
-          "src": "images/20261211-182113/today-rank.webp",
+          "src": "images/20261211-211249/today-rank.webp",
           "label": "单日排名",
           "width": 246,
-          "height": 326
+          "height": 360
         }
       ]
     },
@@ -23,21 +23,21 @@
       "poolEventIds": [
         415
       ],
-      "updatedAt": "2026-12-11 18:21:11",
+      "updatedAt": "2026-12-11 21:12:43",
       "images": [
         {
           "key": "rank",
-          "src": "images/20261211-182113/rank.webp",
+          "src": "images/20261211-211249/rank.webp",
           "label": "今日排名",
           "width": 408,
           "height": 593
         },
         {
           "key": "day-cn",
-          "src": "images/20261211-003357/day-cn.webp",
+          "src": "images/20261211-211249/day-cn.webp",
           "label": "逐日对比 · 国服",
           "width": 701,
-          "height": 892
+          "height": 909
         },
         {
           "key": "day-us",
@@ -82,21 +82,21 @@
       "poolEventIds": [
         475
       ],
-      "updatedAt": "2026-12-11 18:21:11",
+      "updatedAt": "2026-12-11 21:12:47",
       "images": [
         {
           "key": "rank",
-          "src": "images/20261211-182113/rank-2.webp",
+          "src": "images/20261211-211249/rank-2.webp",
           "label": "今日排名",
           "width": 574,
           "height": 562
         },
         {
           "key": "day-cn",
-          "src": "images/20261211-003357/day-cn-2.webp",
+          "src": "images/20261211-211249/day-cn-2.webp",
           "label": "逐日对比 · 国服",
           "width": 982,
-          "height": 492
+          "height": 509
         },
         {
           "key": "day-us",
