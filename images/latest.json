@@ -4,20 +4,6 @@
   "ongoing": true,
   "groups": [
     {
-      "key": "today-rank",
-      "name": "今日排名",
-      "updatedAt": "2026-12-11 21:12:49",
-      "images": [
-        {
-          "key": "today-rank",
-          "src": "images/20261211-211249/today-rank.webp",
-          "label": "单日排名",
-          "width": 246,
-          "height": 360
-        }
-      ]
-    },
-    {
       "key": "new-gacha:scheme-1796574316124",
       "name": "近2次日卡",
       "poolEventIds": [
