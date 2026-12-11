@@ -19,11 +19,6 @@
       "group": "卡池对比",
       "entries": [
         {
-          "key": "first-total",
-          "title": "首日 / 总流水",
-          "kind": "gacha-revenue"
-        },
-        {
           "key": "daily",
           "title": "逐日数据",
           "kind": "gacha-daily"
@@ -32,11 +27,6 @@
           "key": "decay",
           "title": "流水涨跌",
           "kind": "decay"
-        },
-        {
-          "key": "role",
-          "title": "角色表现",
-          "kind": "gacha-role"
         },
         {
           "key": "leaderboard",
