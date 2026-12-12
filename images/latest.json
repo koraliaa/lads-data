@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-12 21:32:45",
+  "updatedAt": "2026-12-12 21:58:17",
   "ongoing": true,
   "groups": [
     {
@@ -9,21 +9,21 @@
       "poolEventIds": [
         415
       ],
-      "updatedAt": "2026-12-12 21:32:41",
+      "updatedAt": "2026-12-12 21:58:13",
       "images": [
         {
           "key": "rank",
-          "src": "images/20261212-213245/rank.webp",
+          "src": "images/20261212-215817/rank.webp",
           "label": "今日排名",
           "width": 421,
-          "height": 576
+          "height": 593
         },
         {
           "key": "day-cn",
-          "src": "images/20261212-212223/day-cn.webp",
+          "src": "images/20261212-215817/day-cn.webp",
           "label": "逐日对比 · 国服",
           "width": 706,
-          "height": 920
+          "height": 937
         },
         {
           "key": "day-us",
@@ -68,21 +68,21 @@
       "poolEventIds": [
         475
       ],
-      "updatedAt": "2026-12-12 21:32:45",
+      "updatedAt": "2026-12-12 21:58:17",
       "images": [
         {
           "key": "rank",
-          "src": "images/20261212-213245/rank-2.webp",
+          "src": "images/20261212-215817/rank-2.webp",
           "label": "今日排名",
           "width": 607,
-          "height": 511
+          "height": 528
         },
         {
           "key": "day-cn",
-          "src": "images/20261212-212223/day-cn-2.webp",
+          "src": "images/20261212-215817/day-cn-2.webp",
           "label": "逐日对比 · 国服",
           "width": 987,
-          "height": 492
+          "height": 509
         },
         {
           "key": "day-us",
