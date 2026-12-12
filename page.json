@@ -30,7 +30,7 @@
         },
         {
           "key": "leaderboard",
-          "title": "流水总榜",
+          "title": "流水排行",
           "kind": "gacha-leaderboard"
         }
       ]
@@ -45,12 +45,6 @@
       "key": "revenue",
       "title": "月度数据",
       "kind": "revenue-monthly",
-      "group": "数据总览"
-    },
-    {
-      "key": "revenue-calendar",
-      "title": "数据日历",
-      "kind": "revenue-calendar",
       "group": "数据总览"
     },
     {
