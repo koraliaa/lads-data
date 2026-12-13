@@ -13,6 +13,12 @@
       "group": "新池与排名"
     },
     {
+      "key": "new-gacha-history",
+      "title": "最近结束",
+      "kind": "new-gacha-history",
+      "group": "最近结束"
+    },
+    {
       "key": "gacha-compare",
       "title": "卡池对比",
       "kind": "gacha-compare",
