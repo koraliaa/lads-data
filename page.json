@@ -139,30 +139,36 @@
     "roles": [
       {
         "id": 1,
+        "name": "沈星回",
         "color": "#AB6FC9"
       },
       {
         "id": 2,
+        "name": "黎深",
         "color": "#5C9EE0"
       },
       {
         "id": 3,
+        "name": "祁煜",
         "color": "#E06EC3"
       },
       {
         "id": 4,
+        "name": "秦彻",
         "color": "#BF2525"
       },
       {
         "id": 5,
+        "name": "夏以昼",
         "color": "#EF8736"
       },
       {
         "id": 6,
+        "name": "敖尹",
         "color": "#E3BD34"
       }
     ],
-    "newPools": {
+    "newGachas": {
       "new-gacha:scheme-1796574316124": [
         {
           "id": 415,
@@ -219,6 +225,76 @@
           }
         }
       ]
-    }
+    },
+    "history": [
+      {
+        "id": 472,
+        "name": "遵命，饲养官",
+        "type": 2,
+        "start": "2026-11-25",
+        "end": "2026-12-03",
+        "publicityDate": "2026-11-23",
+        "rerun": true,
+        "permanent": false,
+        "roles": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "round": "",
+        "price": null,
+        "priceUnit": null,
+        "subType": "",
+        "tag": {
+          "kind": "count",
+          "text": "4人混",
+          "color": "#B4556A",
+          "roles": []
+        },
+        "decay": {
+          "key": "archive-472",
+          "title": "遵命，饲养官",
+          "eventIds": [
+            471,
+            472
+          ]
+        }
+      },
+      {
+        "id": 473,
+        "name": "炽光淋漓",
+        "type": 1,
+        "start": "2026-11-17",
+        "end": "2026-11-24",
+        "publicityDate": "2026-11-15",
+        "rerun": true,
+        "permanent": false,
+        "roles": [
+          4
+        ],
+        "round": "2-2",
+        "price": null,
+        "priceUnit": null,
+        "subType": "",
+        "tag": {
+          "kind": "emoji",
+          "text": "月",
+          "color": "#BF2525",
+          "roles": [
+            4
+          ],
+          "cake": false
+        },
+        "decay": {
+          "key": "archive-473",
+          "title": "炽光淋漓",
+          "eventIds": [
+            470,
+            473
+          ]
+        }
+      }
+    ]
   }
 }

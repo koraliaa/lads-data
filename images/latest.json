@@ -6,10 +6,6 @@
     {
       "key": "new-gacha:scheme-1796574316124",
       "name": "近2次日卡",
-      "poolEventIds": [
-        415
-      ],
-      "updatedAt": "2026-12-13 12:12:10",
       "images": [
         {
           "key": "rank",
@@ -60,15 +56,15 @@
           "width": 551,
           "height": 853
         }
+      ],
+      "updatedAt": "2026-12-13 12:12:10",
+      "poolEventIds": [
+        415
       ]
     },
     {
       "key": "new-gacha:scheme-1796780534305",
       "name": "近3次月卡复刻",
-      "poolEventIds": [
-        475
-      ],
-      "updatedAt": "2026-12-13 12:12:10",
       "images": [
         {
           "key": "rank",
@@ -119,6 +115,10 @@
           "width": 800,
           "height": 457
         }
+      ],
+      "updatedAt": "2026-12-13 12:12:10",
+      "poolEventIds": [
+        475
       ]
     }
   ]
