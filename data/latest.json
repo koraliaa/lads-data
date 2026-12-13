@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13 12:58:10",
+  "updatedAt": "2026-12-13 15:24:09",
   "modules": {
     "events": {
       "src": "data/20261213-125810/lysk-events.bin",
@@ -27,8 +27,8 @@
       "updatedAt": "2026-12-13 12:58:10"
     },
     "rank24h": {
-      "src": "data/20261213-125810/lysk-rank-24h.bin",
-      "updatedAt": "2026-12-13 12:58:09"
+      "src": "data/20261213-152409/lysk-rank-24h.bin",
+      "updatedAt": "2026-12-13 15:24:09"
     },
     "gachaStats": {
       "src": "data/20261213-125810/lysk-gacha-stats.bin",

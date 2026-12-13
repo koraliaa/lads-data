@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13 12:12:10",
+  "updatedAt": "2026-12-13 15:24:10",
   "groups": {
     "leaderboard": [
       {
@@ -240,6 +240,24 @@
           322,
           296,
           409
+        ]
+      },
+      {
+        "key": "archive-472",
+        "title": "遵命，饲养官",
+        "order": 2,
+        "eventIds": [
+          471,
+          472
+        ]
+      },
+      {
+        "key": "archive-473",
+        "title": "炽光淋漓",
+        "order": 3,
+        "eventIds": [
+          470,
+          473
         ]
       }
     ]

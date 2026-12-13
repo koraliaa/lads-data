@@ -13,9 +13,9 @@
       "group": "新池与排名"
     },
     {
-      "key": "gacha-history",
+      "key": "new-gacha-history",
       "title": "最近结束",
-      "kind": "gacha-history",
+      "kind": "new-gacha-history",
       "group": "最近结束"
     },
     {
