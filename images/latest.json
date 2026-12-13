@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-13 09:42:10",
+  "updatedAt": "2026-12-13 09:43:36",
   "ongoing": true,
   "groups": [
     {
@@ -9,14 +9,14 @@
       "poolEventIds": [
         415
       ],
-      "updatedAt": "2026-12-13 09:42:10",
+      "updatedAt": "2026-12-13 09:43:31",
       "images": [
         {
           "key": "rank",
-          "src": "images/20261213-094210/rank.webp",
+          "src": "images/20261213-094336/rank.webp",
           "label": "今日排名",
           "width": 421,
-          "height": 627
+          "height": 610
         },
         {
           "key": "day-cn",
@@ -68,14 +68,14 @@
       "poolEventIds": [
         475
       ],
-      "updatedAt": "2026-12-13 09:42:10",
+      "updatedAt": "2026-12-13 09:43:35",
       "images": [
         {
           "key": "rank",
-          "src": "images/20261213-094210/rank-2.webp",
+          "src": "images/20261213-094336/rank-2.webp",
           "label": "今日排名",
           "width": 607,
-          "height": 596
+          "height": 579
         },
         {
           "key": "day-cn",
