@@ -1,15 +1,19 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14 12:58:10",
+  "updatedAt": "2026-12-14 15:16:11",
   "ongoing": true,
   "groups": [
     {
       "key": "new-gacha:scheme-1796574316124",
       "name": "近2次日卡",
+      "poolEventIds": [
+        415
+      ],
+      "updatedAt": "2026-12-14 15:16:11",
       "images": [
         {
           "key": "rank",
-          "src": "images/20261214-125810/rank.webp",
+          "src": "images/20261214-151611/rank.webp",
           "label": "今日排名",
           "width": 421,
           "height": 593
@@ -56,19 +60,19 @@
           "width": 551,
           "height": 853
         }
-      ],
-      "updatedAt": "2026-12-14 12:58:10",
-      "poolEventIds": [
-        415
       ]
     },
     {
       "key": "new-gacha:scheme-1796780534305",
       "name": "近3次月卡复刻",
+      "poolEventIds": [
+        475
+      ],
+      "updatedAt": "2026-12-14 15:16:11",
       "images": [
         {
           "key": "rank",
-          "src": "images/20261214-125810/rank-2.webp",
+          "src": "images/20261214-151611/rank-2.webp",
           "label": "今日排名",
           "width": 607,
           "height": 562
@@ -115,10 +119,6 @@
           "width": 800,
           "height": 457
         }
-      ],
-      "updatedAt": "2026-12-14 12:58:10",
-      "poolEventIds": [
-        475
       ]
     }
   ]
