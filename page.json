@@ -4,13 +4,13 @@
       "key": "today-rank",
       "title": "今日排名",
       "kind": "today-rank",
-      "group": "新池与排名"
+      "group": "今日排名"
     },
     {
       "key": "new-gacha",
       "title": "新池跟踪",
       "kind": "new-gacha",
-      "group": "新池与排名"
+      "group": "新池跟踪"
     },
     {
       "key": "gacha-history",
