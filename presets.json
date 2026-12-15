@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15 00:50:29",
+  "updatedAt": "2026-12-15 13:39:27",
   "groups": {
     "leaderboard": [
       {
@@ -243,21 +243,13 @@
         ]
       },
       {
-        "key": "archive-472",
-        "title": "遵命，饲养官",
+        "key": "preset-1",
+        "title": "脉脉倾音复刻",
         "order": 2,
         "eventIds": [
-          471,
-          472
-        ]
-      },
-      {
-        "key": "archive-473",
-        "title": "炽光淋漓",
-        "order": 3,
-        "eventIds": [
+          473,
           470,
-          473
+          475
         ]
       }
     ]
