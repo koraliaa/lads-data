@@ -1,24 +1,124 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17 03:20:10",
+  "updatedAt": "2026-12-17 07:38:21",
   "ongoing": true,
   "groups": [
     {
       "key": "new-gacha:scheme-1796574316124",
       "name": "近2次日卡",
-      "images": [],
-      "updatedAt": "2026-12-17 07:35:11",
       "poolEventIds": [
         415
+      ],
+      "updatedAt": "2026-12-17 07:37:54",
+      "images": [
+        {
+          "key": "rank",
+          "src": "images/20261217-073821/rank.webp",
+          "label": "今日排名",
+          "width": 428,
+          "height": 647
+        },
+        {
+          "key": "day-cn",
+          "src": "images/20261217-073821/day-cn.webp",
+          "label": "逐日对比 · 国服",
+          "width": 706,
+          "height": 920
+        },
+        {
+          "key": "day-us",
+          "src": "images/20261217-073821/day-us.webp",
+          "label": "美服",
+          "width": 551,
+          "height": 853
+        },
+        {
+          "key": "day-jp",
+          "src": "images/20261217-073821/day-jp.webp",
+          "label": "日服",
+          "width": 551,
+          "height": 853
+        },
+        {
+          "key": "day-kr",
+          "src": "images/20261217-073821/day-kr.webp",
+          "label": "韩服",
+          "width": 551,
+          "height": 853
+        },
+        {
+          "key": "day-tw",
+          "src": "images/20261217-073821/day-tw.webp",
+          "label": "台服",
+          "width": 551,
+          "height": 853
+        },
+        {
+          "key": "day-global",
+          "src": "images/20261217-073821/day-global.webp",
+          "label": "逐日对比 · 流水",
+          "width": 583,
+          "height": 806
+        }
       ]
     },
     {
       "key": "new-gacha:scheme-1796780534305",
       "name": "近3次月卡复刻",
-      "images": [],
-      "updatedAt": "2026-12-17 07:35:11",
       "poolEventIds": [
         475
+      ],
+      "updatedAt": "2026-12-17 07:38:20",
+      "images": [
+        {
+          "key": "rank",
+          "src": "images/20261217-073821/rank-2.webp",
+          "label": "今日排名",
+          "width": 607,
+          "height": 575
+        },
+        {
+          "key": "day-cn",
+          "src": "images/20261217-073821/day-cn-2.webp",
+          "label": "逐日对比 · 国服",
+          "width": 987,
+          "height": 492
+        },
+        {
+          "key": "day-us",
+          "src": "images/20261217-073821/day-us-2.webp",
+          "label": "美服",
+          "width": 742,
+          "height": 490
+        },
+        {
+          "key": "day-jp",
+          "src": "images/20261217-073821/day-jp-2.webp",
+          "label": "日服",
+          "width": 748,
+          "height": 490
+        },
+        {
+          "key": "day-kr",
+          "src": "images/20261217-073821/day-kr-2.webp",
+          "label": "韩服",
+          "width": 753,
+          "height": 490
+        },
+        {
+          "key": "day-tw",
+          "src": "images/20261217-073821/day-tw-2.webp",
+          "label": "台服",
+          "width": 737,
+          "height": 490
+        },
+        {
+          "key": "day-global",
+          "src": "images/20261217-073821/day-global-2.webp",
+          "label": "逐日对比 · 流水",
+          "width": 800,
+          "height": 457
+        }
       ]
     }
   ]
