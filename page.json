@@ -174,64 +174,7 @@
         "color": "#E3BD34"
       }
     ],
-    "newGachas": {
-      "new-gacha:scheme-1796574316124": [
-        {
-          "id": 415,
-          "name": "不朽者的眠歌",
-          "type": 3,
-          "start": "2026-12-03",
-          "end": "2026-12-17",
-          "publicityDate": "2026-11-30",
-          "rerun": false,
-          "permanent": false,
-          "roles": [
-            1
-          ],
-          "round": "3-2",
-          "price": null,
-          "priceUnit": null,
-          "subType": "",
-          "tag": {
-            "kind": "emoji",
-            "text": "日3.0",
-            "color": "#AB6FC9",
-            "roles": [
-              1
-            ],
-            "cake": false
-          }
-        }
-      ],
-      "new-gacha:scheme-1796780534305": [
-        {
-          "id": 475,
-          "name": "脉脉倾音",
-          "type": 1,
-          "start": "2026-12-10",
-          "end": "2026-12-17",
-          "publicityDate": "2026-12-08",
-          "rerun": true,
-          "permanent": false,
-          "roles": [
-            2
-          ],
-          "round": "",
-          "price": null,
-          "priceUnit": null,
-          "subType": "",
-          "tag": {
-            "kind": "emoji",
-            "text": "月",
-            "color": "#5C9EE0",
-            "roles": [
-              2
-            ],
-            "cake": false
-          }
-        }
-      ]
-    },
+    "newGachas": {},
     "history": [
       {
         "id": 472,
