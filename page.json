@@ -54,15 +54,15 @@
       "group": "数据总览"
     },
     {
-      "key": "event-calendar",
-      "title": "活动日历",
-      "kind": "event-calendar",
-      "group": "数据总览"
-    },
-    {
       "key": "event-period",
       "title": "卡池数据",
       "kind": "event-period",
+      "group": "数据总览"
+    },
+    {
+      "key": "event-calendar",
+      "title": "活动日历",
+      "kind": "event-calendar",
       "group": "数据总览"
     }
   ],
