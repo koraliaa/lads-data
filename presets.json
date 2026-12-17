@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15 18:34:09",
+  "updatedAt": "2026-12-17 10:11:30",
   "groups": {
     "leaderboard": [
       {
@@ -184,40 +184,32 @@
     ],
     "daily": [
       {
-        "key": "preset-1",
-        "title": "🐷近2次日卡",
+        "key": "preset-4",
+        "title": "脉脉倾音复刻",
         "order": 0,
         "eventIds": [
-          415,
-          185
+          475,
+          473,
+          470
         ]
       },
       {
-        "key": "preset-2",
-        "title": "🐟近2次日卡",
+        "key": "preset-5",
+        "title": "精灵日卡",
         "order": 1,
-        "eventIds": [
-          313,
-          173
-        ]
-      },
-      {
-        "key": "preset-3",
-        "title": "近2次日卡",
-        "order": 2,
         "eventIds": [
           415,
           313
         ]
       },
       {
-        "key": "preset-4",
-        "title": "近3次月卡复刻",
-        "order": 3,
+        "key": "preset-6",
+        "title": "鬼王日卡复刻",
+        "order": 2,
         "eventIds": [
-          475,
-          470,
-          473
+          476,
+          469,
+          252
         ]
       }
     ],
@@ -250,24 +242,6 @@
           473,
           470,
           475
-        ]
-      },
-      {
-        "key": "archive-472",
-        "title": "遵命，饲养官",
-        "order": 3,
-        "eventIds": [
-          471,
-          472
-        ]
-      },
-      {
-        "key": "archive-473",
-        "title": "炽光淋漓",
-        "order": 4,
-        "eventIds": [
-          470,
-          473
         ]
       }
     ]
