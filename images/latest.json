@@ -1,15 +1,65 @@
 {
-  "date": "2026-12-17",
-  "updatedAt": "2026-12-17 23:59:05",
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-18 05:00:40",
   "ongoing": true,
   "groups": [
     {
       "key": "new-gacha:scheme-1797472763098",
       "name": "1218日卡复刻",
-      "images": [],
-      "updatedAt": "2026-12-18 05:00:11",
       "poolEventIds": [
         476
+      ],
+      "updatedAt": "2026-12-18 05:00:40",
+      "images": [
+        {
+          "key": "rank",
+          "src": "images/20261218-050040/rank.webp",
+          "label": "今日排名",
+          "width": 446,
+          "height": 577
+        },
+        {
+          "key": "day-cn",
+          "src": "images/20261218-050040/day-cn.webp",
+          "label": "逐日对比 · 国服",
+          "width": 679,
+          "height": 492
+        },
+        {
+          "key": "day-us",
+          "src": "images/20261218-050040/day-us.webp",
+          "label": "美服",
+          "width": 508,
+          "height": 478
+        },
+        {
+          "key": "day-jp",
+          "src": "images/20261218-050040/day-jp.webp",
+          "label": "日服",
+          "width": 508,
+          "height": 478
+        },
+        {
+          "key": "day-kr",
+          "src": "images/20261218-050040/day-kr.webp",
+          "label": "韩服",
+          "width": 503,
+          "height": 476
+        },
+        {
+          "key": "day-tw",
+          "src": "images/20261218-050040/day-tw.webp",
+          "label": "台服",
+          "width": 503,
+          "height": 478
+        },
+        {
+          "key": "day-global",
+          "src": "images/20261218-050040/day-global.webp",
+          "label": "逐日对比 · 流水",
+          "width": 550,
+          "height": 457
+        }
       ]
     }
   ]
