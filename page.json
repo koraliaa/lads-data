@@ -174,7 +174,36 @@
         "color": "#E3BD34"
       }
     ],
-    "newGachas": {},
+    "newGachas": {
+      "new-gacha:scheme-1797472763098": [
+        {
+          "id": 476,
+          "name": "万鬼行绝",
+          "type": 3,
+          "start": "2026-12-18",
+          "end": "2026-12-25",
+          "publicityDate": "2026-12-16",
+          "rerun": true,
+          "permanent": false,
+          "roles": [
+            5
+          ],
+          "round": "",
+          "price": null,
+          "priceUnit": null,
+          "subType": null,
+          "tag": {
+            "kind": "emoji",
+            "text": "日.0",
+            "color": "#EF8736",
+            "roles": [
+              5
+            ],
+            "cake": false
+          }
+        }
+      ]
+    },
     "history": [
       {
         "id": 475,

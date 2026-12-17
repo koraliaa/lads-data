@@ -1,6 +1,16 @@
 {
   "date": "2026-12-17",
   "updatedAt": "2026-12-17 23:59:05",
-  "ongoing": false,
-  "groups": []
+  "ongoing": true,
+  "groups": [
+    {
+      "key": "new-gacha:scheme-1797472763098",
+      "name": "1218日卡复刻",
+      "images": [],
+      "updatedAt": "2026-12-18 05:00:11",
+      "poolEventIds": [
+        476
+      ]
+    }
+  ]
 }
