@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-17 15:22:09",
+  "updatedAt": "2026-12-17 17:13:38",
   "modules": {
     "rank24h": {
-      "src": "data/20261217-152209/lysk-rank-24h.bin",
-      "updatedAt": "2026-12-17 15:22:09"
+      "src": "data/20261217-171338/lysk-rank-24h.bin",
+      "updatedAt": "2026-12-17 17:13:38"
     }
   }
 }
