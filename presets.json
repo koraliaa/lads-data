@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17 17:13:38",
+  "updatedAt": "2026-12-17 23:07:16",
   "groups": {
     "leaderboard": [
       {
@@ -184,12 +184,12 @@
     ],
     "daily": [
       {
-        "key": "preset-5",
-        "title": "精灵日卡",
+        "key": "preset-6",
+        "title": "鬼王日卡复刻",
         "order": 0,
         "eventIds": [
-          415,
-          313
+          476,
+          469
         ]
       },
       {
@@ -203,20 +203,41 @@
         ]
       },
       {
-        "key": "preset-6",
-        "title": "鬼王日卡复刻",
+        "key": "preset-5",
+        "title": "精灵日卡",
         "order": 2,
         "eventIds": [
-          476,
-          469
+          415,
+          313
         ]
       }
     ],
     "decay": [
       {
+        "key": "preset-2",
+        "title": "1218日卡复刻",
+        "order": 0,
+        "eventIds": [
+          469,
+          297,
+          252,
+          476
+        ]
+      },
+      {
+        "key": "preset-1",
+        "title": "脉脉倾音复刻",
+        "order": 1,
+        "eventIds": [
+          473,
+          470,
+          475
+        ]
+      },
+      {
         "key": "preset-4",
         "title": "精灵日卡",
-        "order": 0,
+        "order": 2,
         "eventIds": [
           313,
           185,
@@ -226,50 +247,11 @@
       {
         "key": "preset-5",
         "title": "赛博卡",
-        "order": 1,
+        "order": 3,
         "eventIds": [
           322,
           296,
           409
-        ]
-      },
-      {
-        "key": "preset-1",
-        "title": "脉脉倾音复刻",
-        "order": 2,
-        "eventIds": [
-          473,
-          470,
-          475
-        ]
-      },
-      {
-        "key": "preset-2",
-        "title": "1218日卡复刻",
-        "order": 3,
-        "eventIds": [
-          469,
-          297,
-          252,
-          476
-        ]
-      },
-      {
-        "key": "archive-472",
-        "title": "遵命，饲养官",
-        "order": 4,
-        "eventIds": [
-          471,
-          472
-        ]
-      },
-      {
-        "key": "archive-473",
-        "title": "炽光淋漓",
-        "order": 5,
-        "eventIds": [
-          470,
-          473
         ]
       }
     ]
