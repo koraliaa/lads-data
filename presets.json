@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17 10:11:30",
+  "updatedAt": "2026-12-17 11:34:02",
   "groups": {
     "leaderboard": [
       {
@@ -184,22 +184,22 @@
     ],
     "daily": [
       {
+        "key": "preset-5",
+        "title": "精灵日卡",
+        "order": 0,
+        "eventIds": [
+          415,
+          313
+        ]
+      },
+      {
         "key": "preset-4",
         "title": "脉脉倾音复刻",
-        "order": 0,
+        "order": 1,
         "eventIds": [
           475,
           473,
           470
-        ]
-      },
-      {
-        "key": "preset-5",
-        "title": "精灵日卡",
-        "order": 1,
-        "eventIds": [
-          415,
-          313
         ]
       },
       {
@@ -208,8 +208,7 @@
         "order": 2,
         "eventIds": [
           476,
-          469,
-          252
+          469
         ]
       }
     ],
