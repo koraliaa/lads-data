@@ -61,6 +61,15 @@
       "poolEventIds": [
         415
       ]
+    },
+    {
+      "key": "new-gacha:scheme-1797473242510",
+      "name": "1210月卡复刻",
+      "images": [],
+      "updatedAt": "2026-12-17 10:07:25",
+      "poolEventIds": [
+        475
+      ]
     }
   ]
 }
