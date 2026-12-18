@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-19 00:32:06",
+  "updatedAt": "2026-12-19 00:44:47",
   "modules": {
     "events": {
-      "src": "data/20261218-201340/lysk-events.bin",
-      "updatedAt": "2026-12-18 20:13:40"
+      "src": "data/20261219-004447/lysk-events.bin",
+      "updatedAt": "2026-12-19 00:44:47"
     },
     "revenue": {
       "src": "data/20261215-165755/lysk-revenue.bin",

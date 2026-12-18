@@ -188,13 +188,13 @@
           "roles": [
             5
           ],
-          "round": "",
+          "round": "2-5",
           "price": null,
           "priceUnit": null,
-          "subType": null,
+          "subType": "",
           "tag": {
             "kind": "emoji",
-            "text": "日.0",
+            "text": "日2.0",
             "color": "#EF8736",
             "roles": [
               5
