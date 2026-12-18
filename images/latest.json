@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "updatedAt": "2026-12-18 23:58:34",
+  "date": "2026-12-19",
+  "updatedAt": "2026-12-19 00:32:06",
   "ongoing": true,
   "groups": [
     {
@@ -9,14 +9,14 @@
       "poolEventIds": [
         476
       ],
-      "updatedAt": "2026-12-18 23:58:32",
+      "updatedAt": "2026-12-19 00:32:06",
       "images": [
         {
           "key": "rank",
-          "src": "images/20261218-235834/rank.webp",
+          "src": "images/20261219-003206/rank.webp",
           "label": "今日排名",
-          "width": 446,
-          "height": 611
+          "width": 440,
+          "height": 460
         },
         {
           "key": "day-cn",
