@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20 21:13:06",
+  "updatedAt": "2026-12-20 23:58:29",
   "ongoing": true,
   "groups": [
     {
@@ -9,53 +9,53 @@
       "poolEventIds": [
         476
       ],
-      "updatedAt": "2026-12-20 21:13:06",
+      "updatedAt": "2026-12-20 23:58:28",
       "images": [
         {
           "key": "rank",
-          "src": "images/20261220-211306/rank.webp",
+          "src": "images/20261220-235829/rank.webp",
           "label": "今日排名",
           "width": 456,
-          "height": 562
+          "height": 513
         },
         {
           "key": "day-cn",
-          "src": "images/20261219-235834/day-cn.webp",
+          "src": "images/20261220-235829/day-cn.webp",
           "label": "逐日对比 · 国服",
-          "width": 679,
+          "width": 684,
           "height": 492
         },
         {
           "key": "day-us",
-          "src": "images/20261219-235834/day-us.webp",
+          "src": "images/20261220-235829/day-us.webp",
           "label": "美服",
           "width": 514,
           "height": 480
         },
         {
           "key": "day-jp",
-          "src": "images/20261219-235834/day-jp.webp",
+          "src": "images/20261220-235829/day-jp.webp",
           "label": "日服",
           "width": 524,
           "height": 490
         },
         {
           "key": "day-kr",
-          "src": "images/20261219-235834/day-kr.webp",
+          "src": "images/20261220-235829/day-kr.webp",
           "label": "韩服",
-          "width": 519,
+          "width": 524,
           "height": 490
         },
         {
           "key": "day-tw",
-          "src": "images/20261219-235834/day-tw.webp",
+          "src": "images/20261220-235829/day-tw.webp",
           "label": "台服",
-          "width": 519,
+          "width": 524,
           "height": 490
         },
         {
           "key": "day-global",
-          "src": "images/20261219-235834/day-global.webp",
+          "src": "images/20261220-235829/day-global.webp",
           "label": "逐日对比 · 流水",
           "width": 550,
           "height": 457
