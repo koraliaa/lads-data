@@ -13,9 +13,9 @@
       "group": "新池跟踪"
     },
     {
-      "key": "gacha-history",
+      "key": "recent-ended-gacha",
       "title": "最近结束",
-      "kind": "gacha-history",
+      "kind": "recent-ended-gacha",
       "group": "最近结束"
     },
     {
@@ -54,9 +54,9 @@
       "group": "数据总览"
     },
     {
-      "key": "event-period",
+      "key": "gacha-data",
       "title": "卡池数据",
-      "kind": "event-period",
+      "kind": "gacha-data",
       "group": "数据总览"
     },
     {
