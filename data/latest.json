@@ -1,14 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22 07:26:48",
+  "updatedAt": "2026-12-22 07:42:24",
   "modules": {
     "events": {
       "src": "data/20261219-004447/lysk-events.bin",
       "updatedAt": "2026-12-19 00:44:47"
     },
     "revenue": {
-      "src": "data/20261221-173702/lysk-revenue.bin",
-      "updatedAt": "2026-12-21 17:37:00"
+      "src": "data/20261222-074224/lysk-revenue.bin",
+      "updatedAt": "2026-12-21 17:37:00",
+      "latestDate": "2026-12-19"
     },
     "monthlyRevenue": {
       "src": "data/20261221-173702/lysk-monthly-revenue.bin",
