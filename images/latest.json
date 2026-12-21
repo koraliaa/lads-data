@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22 06:58:05",
+  "updatedAt": "2026-12-22 07:26:48",
   "ongoing": true,
   "groups": [
     {
@@ -9,7 +9,7 @@
       "poolEventIds": [
         476
       ],
-      "updatedAt": "2026-12-22 06:58:05",
+      "updatedAt": "2026-12-22 07:26:47",
       "images": [
         {
           "key": "rank",
@@ -27,14 +27,14 @@
         },
         {
           "key": "day-us",
-          "src": "images/20261221-235827/day-us.webp",
+          "src": "images/20261222-072648/day-us.webp",
           "label": "美服",
           "width": 514,
           "height": 480
         },
         {
           "key": "day-jp",
-          "src": "images/20261221-235827/day-jp.webp",
+          "src": "images/20261222-072648/day-jp.webp",
           "label": "日服",
           "width": 524,
           "height": 490
