@@ -1,1 +1,0 @@
-import{a as e,b as n,t as a,f as i}from"./index-48599ab4.js";const r={__name:"MoneyCell",props:{text:{type:String,default:""},minWidth:{type:String,default:""}},setup(t){return(s,l)=>(e(),n("span",{class:"num-text money-num",style:i({minWidth:t.minWidth})},a(t.text),5))}};export{r as _};
