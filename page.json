@@ -26,7 +26,7 @@
       "entries": [
         {
           "key": "daily",
-          "title": "逐日数据",
+          "title": "逐日对比",
           "kind": "gacha-daily"
         },
         {
