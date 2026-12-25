@@ -174,37 +174,34 @@
         "color": "#E3BD34"
       }
     ],
-    "newGachas": {
-      "new-gacha:scheme-1797472763098": [
-        {
-          "id": 476,
-          "name": "万鬼行绝",
-          "type": 3,
-          "start": "2026-12-18",
-          "end": "2026-12-25",
-          "publicityDate": "2026-12-16",
-          "rerun": true,
-          "permanent": false,
+    "newGachas": {},
+    "recentEndedGachas": [
+      {
+        "id": 476,
+        "name": "万鬼行绝",
+        "type": 3,
+        "start": "2026-12-18",
+        "end": "2026-12-25",
+        "publicityDate": "2026-12-16",
+        "rerun": true,
+        "permanent": false,
+        "roles": [
+          5
+        ],
+        "round": "2-5",
+        "price": null,
+        "priceUnit": null,
+        "subType": "",
+        "tag": {
+          "kind": "emoji",
+          "text": "日2.0",
+          "color": "#EF8736",
           "roles": [
             5
           ],
-          "round": "2-5",
-          "price": null,
-          "priceUnit": null,
-          "subType": "",
-          "tag": {
-            "kind": "emoji",
-            "text": "日2.0",
-            "color": "#EF8736",
-            "roles": [
-              5
-            ],
-            "cake": false
-          }
+          "cake": false
         }
-      ]
-    },
-    "recentEndedGachas": [
+      },
       {
         "id": 475,
         "name": "脉脉倾音",
@@ -229,50 +226,6 @@
             2
           ],
           "cake": false
-        },
-        "decay": {
-          "key": "preset-1",
-          "title": "脉脉倾音复刻",
-          "eventIds": [
-            473,
-            470,
-            475
-          ]
-        }
-      },
-      {
-        "id": 415,
-        "name": "不朽者的眠歌",
-        "type": 3,
-        "start": "2026-12-03",
-        "end": "2026-12-17",
-        "publicityDate": "2026-11-30",
-        "rerun": false,
-        "permanent": false,
-        "roles": [
-          1
-        ],
-        "round": "3-2",
-        "price": null,
-        "priceUnit": null,
-        "subType": "",
-        "tag": {
-          "kind": "emoji",
-          "text": "日3.0",
-          "color": "#AB6FC9",
-          "roles": [
-            1
-          ],
-          "cake": false
-        },
-        "decay": {
-          "key": "preset-4",
-          "title": "精灵日卡",
-          "eventIds": [
-            313,
-            185,
-            415
-          ]
         }
       }
     ]
