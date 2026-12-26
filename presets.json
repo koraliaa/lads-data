@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17 23:07:16",
+  "updatedAt": "2026-12-26 22:08:24",
   "groups": {
     "leaderboard": [
       {
@@ -184,9 +184,19 @@
     ],
     "daily": [
       {
+        "key": "preset-1",
+        "title": "1229混池",
+        "order": 0,
+        "eventIds": [
+          406,
+          322,
+          237
+        ]
+      },
+      {
         "key": "preset-6",
         "title": "鬼王日卡复刻",
-        "order": 0,
+        "order": 1,
         "eventIds": [
           476,
           469
@@ -195,7 +205,7 @@
       {
         "key": "preset-4",
         "title": "脉脉倾音复刻",
-        "order": 1,
+        "order": 2,
         "eventIds": [
           475,
           473,
@@ -205,7 +215,7 @@
       {
         "key": "preset-5",
         "title": "精灵日卡",
-        "order": 2,
+        "order": 3,
         "eventIds": [
           415,
           313
