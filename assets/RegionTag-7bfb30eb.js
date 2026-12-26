@@ -1,0 +1,1 @@
+import{c as n,R as a,a as s,b as l,t as c,f as i}from"./index-53faa153.js";const u={__name:"RegionTag",props:{region:{type:String,default:"global"},title:{type:String,required:!0}},setup(e){const o=e,r=n(()=>{const t=a[o.region]||a.global;return{color:t.text,background:t.soft}});return(t,g)=>(s(),l("span",{class:"region-tag",style:i(r.value)},c(e.title),5))}};export{u as _};
