@@ -174,7 +174,37 @@
         "color": "#E3BD34"
       }
     ],
-    "newGachas": {},
+    "newGachas": {
+      "new-gacha:scheme-1798274540236": [
+        {
+          "id": 406,
+          "name": "白首共此约",
+          "type": 2,
+          "start": "2026-12-29",
+          "end": "2027-01-21",
+          "publicityDate": "2026-12-23",
+          "rerun": false,
+          "permanent": false,
+          "roles": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "round": "26-6",
+          "price": null,
+          "priceUnit": null,
+          "subType": "",
+          "tag": {
+            "kind": "count",
+            "text": "5人混",
+            "color": "#8A7F9E",
+            "roles": []
+          }
+        }
+      ]
+    },
     "recentEndedGachas": [
       {
         "id": 476,
