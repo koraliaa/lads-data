@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29 14:09:53",
+  "updatedAt": "2026-12-29 14:33:17",
   "ongoing": true,
   "groups": [
     {
@@ -9,18 +9,18 @@
       "poolEventIds": [
         406
       ],
-      "updatedAt": "2026-12-29 14:09:52",
+      "updatedAt": "2026-12-29 14:33:16",
       "images": [
         {
           "key": "rank",
-          "src": "images/20261229-140953/rank.webp",
+          "src": "images/20261229-143317/rank.webp",
           "label": "今日排名",
           "width": 644,
-          "height": 1008
+          "height": 976
         },
         {
           "key": "day-cn",
-          "src": "images/20261229-140953/day-cn.webp",
+          "src": "images/20261229-143317/day-cn.webp",
           "label": "逐日对比 · 国服",
           "width": 1012,
           "height": 1273
