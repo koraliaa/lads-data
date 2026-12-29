@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26 22:08:24",
+  "updatedAt": "2026-12-29 14:20:25",
   "groups": {
     "leaderboard": [
       {
@@ -51,7 +51,8 @@
           192,
           181,
           154,
-          132
+          132,
+          406
         ]
       },
       {
@@ -185,7 +186,7 @@
     "daily": [
       {
         "key": "preset-1",
-        "title": "1229混池",
+        "title": "1229周年庆混池",
         "order": 0,
         "eventIds": [
           406,
@@ -195,7 +196,7 @@
       },
       {
         "key": "preset-6",
-        "title": "鬼王日卡复刻",
+        "title": "1218鬼王日卡复刻",
         "order": 1,
         "eventIds": [
           476,
@@ -203,19 +204,9 @@
         ]
       },
       {
-        "key": "preset-4",
-        "title": "脉脉倾音复刻",
-        "order": 2,
-        "eventIds": [
-          475,
-          473,
-          470
-        ]
-      },
-      {
         "key": "preset-5",
         "title": "精灵日卡",
-        "order": 3,
+        "order": 2,
         "eventIds": [
           415,
           313
@@ -224,24 +215,24 @@
     ],
     "decay": [
       {
-        "key": "preset-2",
-        "title": "1218日卡复刻",
+        "key": "preset-3",
+        "title": "1229周年庆混池",
         "order": 0,
+        "eventIds": [
+          322,
+          237,
+          406
+        ]
+      },
+      {
+        "key": "preset-2",
+        "title": "1218鬼王日卡复刻",
+        "order": 1,
         "eventIds": [
           469,
           297,
           252,
           476
-        ]
-      },
-      {
-        "key": "preset-1",
-        "title": "脉脉倾音复刻",
-        "order": 1,
-        "eventIds": [
-          473,
-          470,
-          475
         ]
       },
       {
