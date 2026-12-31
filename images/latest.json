@@ -6,79 +6,14 @@
     {
       "key": "new-gacha:scheme-1798274540236",
       "name": "1229混池",
+      "images": [],
+      "updatedAt": "2026-12-31 12:41:55",
       "poolEventIds": [
         406
       ],
       "eventIds": [
         406,
-        237,
-        116
-      ],
-      "updatedAt": "2026-12-31 12:41:55",
-      "images": [
-        {
-          "key": "rank",
-          "src": "images/20261231-124156/rank.webp",
-          "label": "今日排名",
-          "width": 566,
-          "height": 626
-        },
-        {
-          "key": "day-cn",
-          "src": "images/20261231-123034/day-cn.webp",
-          "label": "逐日对比 · 国服",
-          "width": 1015,
-          "height": 1273
-        },
-        {
-          "key": "day-us",
-          "src": "images/20261231-123034/day-us.webp",
-          "label": "美服",
-          "width": 768,
-          "height": 1226
-        },
-        {
-          "key": "day-jp",
-          "src": "images/20261231-123034/day-jp.webp",
-          "label": "日服",
-          "width": 768,
-          "height": 1226
-        },
-        {
-          "key": "day-kr",
-          "src": "images/20261231-123034/day-kr.webp",
-          "label": "韩服",
-          "width": 766,
-          "height": 1226
-        },
-        {
-          "key": "day-tw",
-          "src": "images/20261231-123034/day-tw.webp",
-          "label": "台服",
-          "width": 752,
-          "height": 1226
-        },
-        {
-          "key": "day-global",
-          "src": "images/20261231-123034/day-global.webp",
-          "label": "逐日对比 · 流水",
-          "width": 870,
-          "height": 1122
-        },
-        {
-          "key": "rank-day-1",
-          "src": "images/20261231-123034/rank-day-1.webp",
-          "label": "第1天",
-          "width": 599,
-          "height": 945
-        },
-        {
-          "key": "rank-day-2",
-          "src": "images/20261231-123034/rank-day-2.webp",
-          "label": "第2天",
-          "width": 566,
-          "height": 660
-        }
+        237
       ]
     }
   ]
