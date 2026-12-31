@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "updatedAt": "2027-01-01 00:00:58",
+  "date": "2027-01-01",
+  "updatedAt": "2027-01-01 00:30:38",
   "ongoing": true,
   "groups": [
     {
@@ -14,14 +14,14 @@
         237,
         116
       ],
-      "updatedAt": "2027-01-01 00:00:58",
+      "updatedAt": "2027-01-01 00:30:35",
       "images": [
         {
           "key": "rank",
-          "src": "images/20270101-000058/rank.webp",
+          "src": "images/20270101-003038/rank.webp",
           "label": "今日排名",
           "width": 566,
-          "height": 594
+          "height": 644
         },
         {
           "key": "day-cn",
@@ -76,6 +76,13 @@
           "key": "rank-day-2",
           "src": "images/20261231-124627/rank-day-2.webp",
           "label": "第2天",
+          "width": 566,
+          "height": 628
+        },
+        {
+          "key": "rank-day-3",
+          "src": "images/20270101-003038/rank-day-3.webp",
+          "label": "第3天",
           "width": 566,
           "height": 628
         }
