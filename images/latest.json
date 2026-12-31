@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01 00:30:38",
+  "updatedAt": "2027-01-01 01:04:00",
   "ongoing": true,
   "groups": [
     {
@@ -81,10 +81,10 @@
         },
         {
           "key": "rank-day-3",
-          "src": "images/20270101-003038/rank-day-3.webp",
+          "src": "images/20270101-010400/rank-day-3.webp",
           "label": "第3天",
           "width": 566,
-          "height": 628
+          "height": 662
         }
       ]
     }
