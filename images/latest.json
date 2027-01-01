@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01 12:18:36",
+  "updatedAt": "2027-01-01 15:14:36",
   "ongoing": true,
   "groups": [
     {
@@ -14,14 +14,14 @@
         237,
         116
       ],
-      "updatedAt": "2027-01-01 12:18:36",
+      "updatedAt": "2027-01-01 15:14:36",
       "images": [
         {
           "key": "rank",
-          "src": "images/20270101-121836/rank.webp",
+          "src": "images/20270101-151436/rank.webp",
           "label": "今日排名",
           "width": 566,
-          "height": 714
+          "height": 748
         },
         {
           "key": "day-cn",
