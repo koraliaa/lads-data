@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01 21:19:36",
+  "updatedAt": "2027-01-01 23:58:33",
   "ongoing": true,
   "groups": [
     {
@@ -14,53 +14,53 @@
         237,
         116
       ],
-      "updatedAt": "2027-01-01 21:19:36",
+      "updatedAt": "2027-01-01 23:58:32",
       "images": [
         {
           "key": "rank",
-          "src": "images/20270101-211936/rank.webp",
+          "src": "images/20270101-235833/rank.webp",
           "label": "今日排名",
           "width": 566,
-          "height": 782
+          "height": 766
         },
         {
           "key": "day-cn",
-          "src": "images/20270101-000058/day-cn.webp",
+          "src": "images/20270101-235833/day-cn.webp",
           "label": "逐日对比 · 国服",
           "width": 1015,
           "height": 1273
         },
         {
           "key": "day-us",
-          "src": "images/20270101-000058/day-us.webp",
+          "src": "images/20270101-235833/day-us.webp",
           "label": "美服",
-          "width": 768,
-          "height": 1226
-        },
-        {
-          "key": "day-jp",
-          "src": "images/20270101-000058/day-jp.webp",
-          "label": "日服",
           "width": 773,
           "height": 1226
         },
         {
+          "key": "day-jp",
+          "src": "images/20270101-235833/day-jp.webp",
+          "label": "日服",
+          "width": 778,
+          "height": 1226
+        },
+        {
           "key": "day-kr",
-          "src": "images/20270101-000058/day-kr.webp",
+          "src": "images/20270101-235833/day-kr.webp",
           "label": "韩服",
-          "width": 772,
+          "width": 777,
           "height": 1226
         },
         {
           "key": "day-tw",
-          "src": "images/20270101-000058/day-tw.webp",
+          "src": "images/20270101-235833/day-tw.webp",
           "label": "台服",
           "width": 752,
           "height": 1226
         },
         {
           "key": "day-global",
-          "src": "images/20270101-000058/day-global.webp",
+          "src": "images/20270101-235833/day-global.webp",
           "label": "逐日对比 · 流水",
           "width": 870,
           "height": 1122
